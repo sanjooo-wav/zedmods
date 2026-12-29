@@ -13,7 +13,7 @@
 [INFO] VISE::_SET_UPDATE_REMINDER ready
 [INFO] phone comms: notifications, sms, and calls registered
 [INFO] live native handler verification: verified=6829, skipped=0
-[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 1039 ms
+[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 950 ms
 [INFO] save blob: waiting for the runner's own save functions
 [INFO] vehicle search guard installed (a vehicle without all its parts counts as one that does not fit)
 [INFO] IS_PED_ON_FOOT component guard installed
@@ -125,7 +125,7 @@
 [INFO] [vise-vfs] initial scan: 3512 loose override(s) across 2 mount(s) [audio:/, homestead:/] (75886 KB)
 [INFO] [vise-vfs] patch scan: 0 file(s), 0 target(s), 0 conflict(s), 0 binary-skip(s)
 [INFO] [vise-vfs] initial stream scan: 0 stream asset(s) (0 KB, ignored=0)
-[INFO] [vise-vfs] startup_ms=1477 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
+[INFO] [vise-vfs] startup_ms=1117 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
 [INFO] [vise-vfs] deferring fiDevice hook (local_device_not_ready); waiting for fiDeviceLocal
 [INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
 [INFO] [vise-vfs] registered submenu inside vise-menu Extensions
@@ -149,9 +149,9 @@
 [INFO] game backdrop: data/ttdb/ui/ttdb_ui.ttpf not located; using gradient fallback
 [INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
 [INFO] DX12 overlay probe deferred until the first script tick plus 2000 ms (avoids the NVIDIA boot shader-compile deadlock)
-[INFO] [vise-vfs] startup_ms=7990 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
+[INFO] [vise-vfs] startup_ms=6972 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
 [INFO] [vise-vfs] hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
-[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 6506 ms after plugin load
+[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 5849 ms after plugin load
 [INFO] save blob: installed over the runner's save functions
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions.legacy.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions.legacy.awc
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions_booms.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions_booms.awc
@@ -170,11 +170,11 @@
 [WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
 [INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, new generation
 [INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, same load
-[INFO] [vise-menu] live tick active: ped=(0x1AA00B4932DE5EB1,0x200016B342A4D) pos=(-1220.8,84.6,1.1) clock=11:15 base=0x7FF6E8E20000 weathers=168
+[INFO] [vise-menu] live tick active: ped=(0xB5A41D94C29C16E0,0x200016B342B6B) pos=(-1220.8,84.6,1.1) clock=11:15 base=0x7FF6E8E20000 weathers=168
 [INFO] [vise-textures] vise-textures 0.1.0 loaded (GTA VI 1.0.2.1 / VISE)
 [INFO] [vise-textures] textures folder: C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\textures (0 .dgtex file(s))
 [INFO] [vise-textures] standby: no .dgtex texture files in mods/textures or packages (nothing hooked)
-[WARN] perf hitch: severe 18147us top vise-menu 11789us, vise-luau 5197us, vise-compat-vicehook 1068us
+[WARN] perf hitch: severe 31669us top vise-menu 25726us, vise-luau 5450us, vise-compat-vicehook 396us
 [INFO] Frame generation safe mode: VISE did not patch IDXGISwapChain::Present/Present1 or ID3D12CommandQueue::ExecuteCommandLists on the shared dxgi.dll/d3d12.dll vtables (VODKA Page Up upscaler, sl.interposer.dll, DLSS-G, FSR3 frame generation, or XeSS-FG). VISE Menu keeps drawing on the external D3D11 overlay. Set frame_gen_compat = off in vise.ini to force the in-process DX12 hook (that turns frame generation off).
 [INFO] External HUD fallback active: vise.ui and native HUD callbacks will render through VISE Menu's external D3D11 overlay
 [INFO] [ZED_BankHeist] settings file ZED_Bank_settings.luau loaded
@@ -194,10 +194,11 @@
 [WARN] game ui picture: decoded first=#00000000 checksum=0x1674FCA1 (4194304 bytes)
 [INFO] [ZED_BankHeist] [Big One] map: the big bank is marked, look high, number 140033, box 3
 [INFO] [ZED_BankHeist] save-load fix: kit set to 4 charges
-[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B0F800000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
+[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B12000000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\arrow_spin.png' as 'ui_kit_ZED_Bank_images_arrow_spin_png' 1024x1024 key=0xBB60BCFCBAF6E920
 [WARN] game ui picture: decoded first=#00000000 checksum=0x55A6BE19 (4194304 bytes)
-[WARN] game ui atlas: built 2048x1024 from the game's files: 8 fonts, 976 glyphs, 39 icons, 15 shapes in 894 ms
+[INFO] [ZED_BankHeist] controller: connected=true backend=hid type=dualshock name=DualShock Controller
+[WARN] game ui atlas: built 2048x1024 from the game's files: 8 fonts, 976 glyphs, 39 icons, 15 shapes in 927 ms
 [INFO] ui_kit: text and buttons now in the game's own font and icons (0x600655CEC00C9C6C)
 [INFO] [Real Guns] Duke 1922 -> Colt M1911
 [INFO] [Real Guns] long name: Duke 1922 Pistol -> Colt M1911 Pistol
@@ -308,17 +309,15 @@
 [INFO] [Real Guns] Coil Shocker -> Taser X26
 [INFO] [Real Guns] long name: Shocker Stun Gun -> Taser X26 Stun Gun
 [INFO] [Real Guns] round 1: 54 of 54 guns have their real name, 21 of 21 brands, 54 long names
-[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
-[INFO] [ZED_BankHeist] controller: connected=true backend=hid type=dualshock name=DualShock Controller
-[INFO] script ticks: 333 in the last 10 s (33.3 Hz, every game frame); 1213 game script contexts passed over (no resource container)
-[INFO] script ticks: 223 in the last 10 s (22.3 Hz, every game frame); 2995 game script contexts passed over (no resource container)
-[INFO] ui_kit: last 600 ticks: 3 game frames without a tick, most pieces in a frame 0, dropped at most 0
-[INFO] script ticks: 255 in the last 10 s (25.5 Hz, every game frame); 1858 game script contexts passed over (no resource container)
-[INFO] script ticks: 281 in the last 10 s (28.1 Hz, every game frame); 0 game script contexts passed over (no resource container)
+[INFO] script ticks: 359 in the last 10 s (35.9 Hz, every game frame); 1032 game script contexts passed over (no resource container)
 [INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 0, dropped at most 0
-[WARN] perf hitch: severe 58902us top vise-menu 58183us, vise-luau 469us, vise-compat-vicehook 241us
+[INFO] script ticks: 324 in the last 10 s (32.4 Hz, every game frame); 2341 game script contexts passed over (no resource container)
+[INFO] script ticks: 228 in the last 10 s (22.8 Hz, every game frame); 3863 game script contexts passed over (no resource container)
+[INFO] script ticks: 280 in the last 10 s (28.0 Hz, every game frame); 133 game script contexts passed over (no resource container)
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 0, dropped at most 0
+[WARN] perf hitch: severe 72836us top vise-menu 72085us, vise-luau 498us, vise-compat-vicehook 245us
 [INFO] vise-menu: using a native DirectComposition surface for the D3D11 overlay
-[INFO] script ticks: 299 in the last 10 s (29.9 Hz, every game frame); 190 game script contexts passed over (no resource container)
+[INFO] script ticks: 300 in the last 10 s (30.0 Hz, every game frame); 449 game script contexts passed over (no resource container)
 [INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
 [INFO] [ZED_BankHeist] settings: vault kit put back on the counter
 [INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
@@ -326,13 +325,14 @@
 [INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
 [INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
 [INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
-[INFO] [ZED_BankHeist] pickup: at the desk, walked 0.24 m, 0.24 m and 5 degrees left to line up
-[INFO] script ticks: 302 in the last 10 s (30.2 Hz, every game frame); 0 game script contexts passed over (no resource container)
-[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.10 (hand reached it), hand 0.13 m away, closest 0.10 m
+[INFO] script ticks: 300 in the last 10 s (30.0 Hz, every game frame); 0 game script contexts passed over (no resource container)
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] [ZED_BankHeist] pickup: at the desk (step back), started 0.68 m away, walked 3.80 m, turned from 11 to 11 degrees off, 0.01 m left to line up
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
 [INFO] [ZED_BankHeist] pickup: exit_front played backwards
 [INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
-[WARN] perf hitch: severe 42722us top vise-luau 42450us, vise-compat-vicehook 223us, vise-menu 43us
-[INFO] [ZED_BankHeist] anim: putaway phase 0.50 at frame 24
+[WARN] perf hitch: severe 29880us top vise-luau 29453us, vise-compat-vicehook 379us, vise-menu 42us
+[INFO] [ZED_BankHeist] anim: putaway phase 0.52 at frame 25
 [INFO] [ZED_BankHeist] pickup: putaway played=true, ~42 frames
 [INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\ring_fill.png' as 'ZED_Bank_ring_fill' 2048x2048 key=0xED6CD542C7BD3C77
@@ -341,7 +341,6 @@
 [WARN] game ui picture: decoded first=#FFFFFF00 checksum=0x50C1C037 (16777216 bytes)
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\drill.png' as 'ZED_Bank_ring_drill' 256x256 key=0x03B897C5D04166CE
 [WARN] game ui picture: decoded first=#00000000 checksum=0xDBF39F42 (262144 bytes)
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
 [INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
 [INFO] [ZED_BankHeist] settings: vault kit put back on the counter
 [INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
@@ -349,24 +348,30 @@
 [INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
 [INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
 [INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
-[INFO] [ZED_BankHeist] pickup: at the desk, walked 1.21 m, 0.04 m and 37 degrees left to line up
-[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
-[INFO] [ZED_BankHeist] pickup: exit_front played backwards
-[INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
-[INFO] [ZED_BankHeist] anim: putaway phase 0.51 at frame 25
-[INFO] [ZED_BankHeist] pickup: putaway played=true, ~42 frames
-[INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
 [INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
-[INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
-[INFO] [ZED_BankHeist] settings: vault kit put back on the counter
-[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 28422 (PH_R_Hand) -> -1
-[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
-[INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
-[INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
-[INFO] [ZED_BankHeist] pickup: at the desk, walked 0.45 m, 0.44 m and 5 degrees left to line up
+[INFO] [ZED_BankHeist] pickup: at the desk (step back), started 0.54 m away, walked 3.93 m, turned from -8 to -8 degrees off, 0.16 m left to line up
 [INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
 [INFO] [ZED_BankHeist] pickup: exit_front played backwards
 [INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
 [INFO] [ZED_BankHeist] anim: putaway phase 0.50 at frame 25
 [INFO] [ZED_BankHeist] pickup: putaway played=true, ~43 frames
 [INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
+[INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
+[INFO] [ZED_BankHeist] settings: vault kit put back on the counter
+[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
+[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 28422 (PH_R_Hand) -> -1
+[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
+[INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
+[INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 1.61 m away, walked 1.85 m, turned from 17 to 17 degrees off, 0.07 m left to line up
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
+[INFO] [ZED_BankHeist] pickup: exit_front played backwards
+[INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
+[INFO] [ZED_BankHeist] anim: putaway phase 0.51 at frame 25
+[INFO] [ZED_BankHeist] pickup: putaway played=true, ~42 frames
+[INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 2.47 m away, walked 2.71 m, turned from -3 to -3 degrees off, 0.01 m left to line up
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.09 (hand reached it), hand 0.06 m away, closest 0.03 m
+[INFO] [ZED_BankHeist] anim: putaway phase 0.51 at frame 25
+[INFO] [ZED_BankHeist] pickup: putaway played=true, ~42 frames
