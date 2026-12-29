@@ -209,6 +209,17 @@ local CFG = {
 	phone_text = false,            -- put Yasmani's text into the phone's Messages app (stays in your save); v1.20d: off for now
 	yasmani_words = "Got something for you to pick up at the store.", -- what Yasmani's message says
 	shop_radius = 3.0,             -- how close to Yasmani's counter for his prompts
+	kit_pickup_simple = true,      -- true: take the drill and it goes straight into the bag; false: the old pickup + inspect animations
+	kit_pickup_reverse = true, -- true: that grab is the put-down hammer animation run backwards; false: the hammer pickup clips
+	kit_pickup_reverse_time = 1.5, -- seconds for each of its two halves (reach, lift)
+	kit_pickup_slow_from = 1.6, -- metres before the drill spot where she starts to slow down
+	kit_pickup_slowest = 0.4, -- her walking speed when she arrives (1 = normal walk)
+	kit_pickup_reach_start = 0.7, -- where in the reach she starts: 0.99 = the whole motion, lower = her hand is already on its way
+	kit_pickup_pause = 0.35, -- seconds she stands still on the exact spot before the animation starts
+	kit_pickup_ease = 0.7, -- seconds from standing still into the reach (higher = softer)
+	kit_pickup_grab_at = 0.9, -- the drill moves when her hand reaches it; this is the latest moment of the lift for it (1 = at once, 0.3 = late)
+	kit_pickup_lift_end = 0.35, -- where the lift stops and the put-away starts (higher = sooner)
+	kit_pickup_blend = 0.5, -- seconds the lift melts into the put-away
 	drill_prop = true,             -- put the drill on the vault door
 	drill_fwd = 0.55,              -- metres in front of Lucia where the drill sits
 	drill_up = -0.07,              -- metres up from Lucia's hips
@@ -408,6 +419,7 @@ local N = {
 	OBJ_EXISTS = { "OBJECT::DOES_OBJECT_OF_TYPE_EXIST_AT_COORDS", "v3,f32,u64,b->b" },
 	SCENARIO = { "0xEDD6EAB0ADB4ABC9", "h,u32,i32,b,u32,f32,b->" },
 	CLEAR_TASKS = { "0x834CDF67555CB075", "h,b,b->" },
+	CLEAR_TASKS_SOFT = { "0xE9500D321E10C3ED", "h,b,b->" },
 	GO_TO_COORD = { "0x8705C177A43BB734", "h,v3,f32,h,u64,u32,f32->" },
 	SET_WANTED = { "0x88C97E5E37D82C5F", "h,i32->" },
 	LOS_PROBE = { "0x5CE1AA79C886F927", "v3,v3,i32,h,i32->i32" },
@@ -974,6 +986,16 @@ local function yas_say(line: string): ()
 	else
 		log_("Yasmani (no native subtitles in this VISE): " .. line)
 	end
+end
+
+-- Undo the take: the desk was out of reach, so the drill stays on Yasmani's counter and can be taken again.
+function YAS.take_back(): boolean
+	if not KIT.drill then return false end
+	KIT.drill = false
+	KIT.charges = math.max(0, KIT.charges - CFG.kit_gift_charges)
+	KIT.texted = true
+	save_kit()
+	return true
 end
 
 local function yas_give(): ()
@@ -2538,17 +2560,23 @@ local INB = { vi = 0, n = 0, inside = false, door_int = {} :: { [number]: number
 
 local D_HD2 = "ambient@iteminteraction@inspection@misc@harddrive@righthand@female@2h"
 N.ANIM_TIME = { "0x61D7758C9D8ADFC7", "h,u32,u32->f32" }
-local function anim_once(ped, dict: string, clip: string, at: number?, fn: (() -> ())?, cut: boolean?): (boolean, number)
+local function anim_once(ped, dict: string, clip: string, at: number?, fn: (() -> ())?, cut: boolean?, blend: number?): (boolean, number)
 	local dh, ch = j32(dict), j32(clip)
 	nat(N.REQ_ANIM_DICT, dh)
 	for _ = 1, 120 do
 		if nat(N.ANIM_DICT_LOADED, dh) == true then break end
 		vise.wait(0)
 	end
-	nat(N.PLAY_SCRIPTED_ANIM, ped, anim_params(dh, ch, { name = "once", dur = -1, flags = 0 }))
+	local params = anim_params(dh, ch, { name = "once", dur = -1, flags = 0 })
+	if blend then
+		buffer.writef32(params, 0x20, blend)
+		buffer.writef32(params, 0x50, blend)
+	end
+	nat(N.PLAY_SCRIPTED_ANIM, ped, params)
 	local n, seen, done = 0, false, fn == nil
 	for f = 1, 480 do
 		vise.wait(0)
+		if ANIM_STATE.each then ANIM_STATE.each() end
 		local on = nat(N.IS_PLAYING_ANIM, ped, dh, ch, 3) == true
 		if on then
 			seen = true
@@ -2594,6 +2622,11 @@ end
 local function hand_attach(ped): ()
 	if not HAND.ent or HAND.bone < 1 then return end
 	local f = HAND.fit
+	if HAND.custom then -- COUNTER.hold_take / hold_put, in degrees; the native takes radians
+		local m = HAND.custom
+		nat(N.ATTACH, HAND.ent, ped, HAND.bone, m.x, m.y, m.z, math.rad(m.rx), math.rad(m.ry), math.rad(m.rz), false, false, false, true, 2)
+		return
+	end
 	nat(N.ATTACH, HAND.ent, ped, HAND.bone, f.x, f.y, f.z, f.rx, f.ry, f.rz, false, false, false, true, 2)
 end
 local function hand_use(mode: string, ped): ()
@@ -2690,8 +2723,69 @@ COUNTER.spawn = function(ped): boolean
 	log_("pickup: counter drill not found after the spawn")
 	return false
 end
-COUNTER.pickup = function(ped): boolean
+-- COUNTER.walk_up, .reverse_take and .pace
+do
+	local ok, err = pcall(function()
+		require("ZED_Bank_runtime_pickup")(COUNTER, {
+			CFG = CFG, N = N, nat = nat, j32 = j32, log_ = log_, dist = dist, HAND = HAND, PICK_SPOT = PICK_SPOT,
+			D_HD2 = D_HD2, ANIM_STATE = ANIM_STATE, anim_params = anim_params, hand_attach = hand_attach,
+		})
+	end)
+	if not ok then
+		log_("pickup: scripts\\lib\\ZED_Bank_runtime_pickup.luau is missing or broken: " .. tostring(err))
+	end
+end
+COUNTER.pickup = function(ped): any
 	if not COUNTER.ent then return false end
+	if CFG.kit_pickup_simple ~= false then
+		-- simple pickup: Lucia walks up, takes the drill off the counter and puts it away; no inspecting or flipping.
+		if not COUNTER.walk_up then return false end -- ZED_Bank_runtime_pickup.luau is missing
+		HAND.custom = COUNTER.hold_take
+		HAND.bone = hand_bone(ped)
+		local function take()
+			local h = COUNTER.ent
+			COUNTER.ent = nil
+			COUNTER.kit = false
+			if h then
+				nat(N.FREEZE, h, false)
+				HAND.ent = h
+				hand_use("look", ped)
+			end
+		end
+		-- the clips are made for this spot, else her hand misses the drill
+		if not COUNTER.walk_up(ped) then return "retry" end
+		if not (CFG.kit_pickup_reverse ~= false and COUNTER.reverse_take(ped, take)) then
+			for _, d in ipairs({ T_ENTER, T_BASE, T_EXIT }) do nat(N.REQ_ANIM_DICT, j32(d)) end
+			for _ = 1, 240 do
+				if nat(N.ANIM_DICT_LOADED, j32(T_ENTER)) == true and nat(N.ANIM_DICT_LOADED, j32(T_BASE)) == true
+					and nat(N.ANIM_DICT_LOADED, j32(T_EXIT)) == true then break end
+				vise.wait(0)
+			end
+			for _, st in ipairs({ { T_ENTER, TOOL.side }, { T_BASE, "base" }, { T_EXIT, "exit_front", TOOL.grab_at, take } }) do
+				local ok, frames = anim_once(ped, st[1], st[2], st[3], st[4])
+				log_(string.format("pickup: %s played=%s, ~%d frames", st[2], tostring(ok), frames))
+			end
+		end
+		if not HAND.ent then take() end
+		yas_say(TEXT.yas_careful)
+		local px, py, pz = nat(N.GET_ENTITY_COORDS, ped, true)
+		if type(px) == "number" and type(vise.audio) == "table" then
+			pcall(vise.audio.play_at, "ZED_Bank_sounds/drill_start.wav", px, py, pz + 1.0, { near = 2, far = 20, volume = 0.8 })
+		end
+		-- Lucia and the drill together: the put-away clip, the drill leaves her hand halfway through (into the bag)
+		nat(N.REQ_ANIM_DICT, j32(D_HD2))
+		for _ = 1, 240 do
+			if nat(N.ANIM_DICT_LOADED, j32(D_HD2)) == true then break end
+			vise.wait(0)
+		end
+		COUNTER.switch_to_put(ped)
+		local ok, frames = anim_once(ped, D_HD2, "putaway", 0.5, function() hand_remove() end, false, CFG.kit_pickup_blend or 0.5)
+		ANIM_STATE.each = nil
+		log_(string.format("pickup: putaway played=%s, ~%d frames", tostring(ok), frames))
+		hand_remove()
+		log_("pickup: the drill went into the bag (simple pickup)")
+		return true
+	end
 	pickup_snap(ped)
 	HAND.bone = hand_bone(ped)
 	local function grab()
@@ -4605,14 +4699,21 @@ vise.on_tick(function(dt: number)
 				if YAS.take then YAS.take:hide() end
 				if YAS.buy then YAS.buy:hide() end
 				local ok, done = pcall(COUNTER.pickup, ped)
+				if COUNTER.pace then COUNTER.pace(ped, nil) end -- also after an error: she must never stay slow
+				ANIM_STATE.each, HAND.custom = nil, nil
 				if not (ok and done) then
 					log_("pickup: did not play through (" .. tostring(done) .. ")")
 					pcall(hand_remove)
 					pcall(counter_remove)
 				end
-				yas_say(TEXT.yas_kit_short)
-				ACQ.title, ACQ.sub = "VAULT KIT ACQUIRED", string.format("DRILL + %d CHARGES", CFG.kit_gift_charges)
-				ACQ.t = ACQ.len
+				if ok and done == "retry" then
+					YAS.take_back() -- the desk was out of reach: the drill stays there and can be taken again
+					toast("Get closer to the desk")
+				else
+					yas_say(TEXT.yas_kit_short)
+					ACQ.title, ACQ.sub = "VAULT KIT ACQUIRED", string.format("DRILL + %d CHARGES", CFG.kit_gift_charges)
+					ACQ.t = ACQ.len
+				end
 			end
 		elseif near_shop then
 				if not KIT.drill then
