@@ -13,7 +13,7 @@
 [INFO] VISE::_SET_UPDATE_REMINDER ready
 [INFO] phone comms: notifications, sms, and calls registered
 [INFO] live native handler verification: verified=6829, skipped=0
-[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 1033 ms
+[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 1026 ms
 [INFO] save blob: waiting for the runner's own save functions
 [INFO] vehicle search guard installed (a vehicle without all its parts counts as one that does not fit)
 [INFO] IS_PED_ON_FOOT component guard installed
@@ -125,7 +125,7 @@
 [INFO] [vise-vfs] initial scan: 3512 loose override(s) across 2 mount(s) [audio:/, homestead:/] (75886 KB)
 [INFO] [vise-vfs] patch scan: 0 file(s), 0 target(s), 0 conflict(s), 0 binary-skip(s)
 [INFO] [vise-vfs] initial stream scan: 0 stream asset(s) (0 KB, ignored=0)
-[INFO] [vise-vfs] startup_ms=1577 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
+[INFO] [vise-vfs] startup_ms=1596 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
 [INFO] [vise-vfs] deferring fiDevice hook (local_device_not_ready); waiting for fiDeviceLocal
 [INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
 [INFO] [vise-vfs] registered submenu inside vise-menu Extensions
@@ -149,9 +149,9 @@
 [INFO] game backdrop: data/ttdb/ui/ttdb_ui.ttpf not located; using gradient fallback
 [INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
 [INFO] DX12 overlay probe deferred until the first script tick plus 2000 ms (avoids the NVIDIA boot shader-compile deadlock)
-[INFO] [vise-vfs] startup_ms=9053 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
+[INFO] [vise-vfs] startup_ms=8799 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
 [INFO] [vise-vfs] hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
-[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 7470 ms after plugin load
+[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 7197 ms after plugin load
 [INFO] save blob: installed over the runner's save functions
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions.legacy.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions.legacy.awc
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions_booms.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions_booms.awc
@@ -170,11 +170,12 @@
 [WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
 [INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, new generation
 [INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, same load
-[INFO] [vise-menu] live tick active: ped=(0x610720DE236CC451,0x200016B3433B0) pos=(-1183.1,101.7,1.2) clock=11:27 base=0x7FF6E8E20000 weathers=168
+[INFO] [vise-menu] live tick active: ped=(0x9D37B993ED39B2E1,0x200016B343457) pos=(-1183.1,101.7,1.2) clock=11:27 base=0x7FF6E8E20000 weathers=168
 [INFO] [vise-textures] vise-textures 0.1.0 loaded (GTA VI 1.0.2.1 / VISE)
 [INFO] [vise-textures] textures folder: C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\textures (0 .dgtex file(s))
 [INFO] [vise-textures] standby: no .dgtex texture files in mods/textures or packages (nothing hooked)
-[WARN] perf hitch: severe 55290us top vise-luau 31744us, vise-menu 21930us, vise-vfs 1225us
+[WARN] perf hitch: severe 38478us top vise-menu 25736us, vise-luau 8495us, vise-textures 2046us
+[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B13400000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
 [INFO] Frame generation safe mode: VISE did not patch IDXGISwapChain::Present/Present1 or ID3D12CommandQueue::ExecuteCommandLists on the shared dxgi.dll/d3d12.dll vtables (VODKA Page Up upscaler, sl.interposer.dll, DLSS-G, FSR3 frame generation, or XeSS-FG). VISE Menu keeps drawing on the external D3D11 overlay. Set frame_gen_compat = off in vise.ini to force the in-process DX12 hook (that turns frame generation off).
 [INFO] External HUD fallback active: vise.ui and native HUD callbacks will render through VISE Menu's external D3D11 overlay
 [INFO] [ZED_BankHeist] settings file ZED_Bank_settings.luau loaded
@@ -191,32 +192,77 @@
 [INFO] ui_kit: drawing with game (game sprites)
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\heli_spin.png' as 'ui_kit_ZED_Bank_images_heli_spin_png' 1024x1024 key=0xB80C93A34FB0225C
 [WARN] game ui picture: decoded first=#00000000 checksum=0x1674FCA1 (4194304 bytes)
-[INFO] [ZED_BankHeist] [Big One] map: the big bank is marked, look high, number 140033, box 1793
+[INFO] [ZED_BankHeist] [Big One] map: the big bank is marked, look high, number 140033, box 3
 [INFO] [ZED_BankHeist] save-load fix: kit set to 2 charges
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\arrow_spin.png' as 'ui_kit_ZED_Bank_images_arrow_spin_png' 1024x1024 key=0xBB60BCFCBAF6E920
 [WARN] game ui picture: decoded first=#00000000 checksum=0x55A6BE19 (4194304 bytes)
-[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B13400000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
 [INFO] [ZED_BankHeist] controller: connected=true backend=hid type=dualshock name=DualShock Controller
-[WARN] game ui atlas: built 2048x1024 from the game's files: 8 fonts, 976 glyphs, 39 icons, 15 shapes in 851 ms
+[WARN] game ui atlas: built 2048x1024 from the game's files: 8 fonts, 976 glyphs, 39 icons, 15 shapes in 952 ms
 [INFO] ui_kit: text and buttons now in the game's own font and icons (0x600655CEC00C9C6C)
-[INFO] script ticks: 263 in the last 10 s (26.3 Hz, every game frame); 1683 game script contexts passed over (no resource container)
-[WARN] perf hitch: severe 20603us top vise-luau 20191us, vise-compat-vicehook 228us, vise-menu 177us
-[INFO] script ticks: 208 in the last 10 s (20.8 Hz, every game frame); 2194 game script contexts passed over (no resource container)
-[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
-[INFO] ui_kit: last 600 ticks: 2 game frames without a tick, most pieces in a frame 0, dropped at most 0
-[INFO] script ticks: 218 in the last 10 s (21.8 Hz, every game frame); 4612 game script contexts passed over (no resource container)
+[INFO] script ticks: 246 in the last 10 s (24.6 Hz, every game frame); 2194 game script contexts passed over (no resource container)
+[INFO] script ticks: 206 in the last 10 s (20.6 Hz, every game frame); 2487 game script contexts passed over (no resource container)
+[INFO] vise-menu: using a native DirectComposition surface for the D3D11 overlay
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 0, dropped at most 0
+[INFO] script ticks: 223 in the last 10 s (22.3 Hz, every game frame); 3993 game script contexts passed over (no resource container)
 [INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 28422 (PH_R_Hand) -> -1
 [INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
 [INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
 [INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
-[INFO] script ticks: 278 in the last 10 s (27.8 Hz, every game frame); 400 game script contexts passed over (no resource container)
-[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.71 m away, walked 0.67 m, arrived at 0.83 m/s, stopped 0.06 m and 22 degrees off
-[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: 1.2 m: 0.00, 0.9 m: 0.00, 0.6 m: 0.57, 0.3 m: 0.60; curved in: false
+[INFO] [ZED_BankHeist] hold: showing Drill 1: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 1: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] hold: showing Drill 2: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] script ticks: 233 in the last 10 s (23.3 Hz, every game frame); 883 game script contexts passed over (no resource container)
+[INFO] script ticks: 233 in the last 10 s (23.3 Hz, every game frame); 218 game script contexts passed over (no resource container)
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move 0.00 0.02 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move 0.00 0.04 0.00, turn 0 0 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 85, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.04 0.00, turn 0 0 0
+[WARN] perf hitch: severe 1463052us top vise-menu 1459106us, vise-luau 3726us, vise-compat-vicehook 202us
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.02 0.00, turn 0 0 0
+[INFO] script ticks: 183 in the last 10 s (18.3 Hz, every game frame); 2686 game script contexts passed over (no resource container)
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 15 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 30 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 15 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn -15 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn -30 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn -15 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 15 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 30 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 15 0
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 15
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 30
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 45
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 60
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 75
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 90
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 105
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 120
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 135
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 150
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 165
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 -180
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 -165
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 93, dropped at most 0
+[INFO] [ZED_BankHeist] hold: saved Drill 2: move -0.02 0.00 0.00, turn 0 0 -165
+[INFO] [ZED_BankHeist] Drill in hand: Saved. Drill 2 is now Yasmani's drill.
+[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
+[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 28422 (PH_R_Hand) -> -1
+[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
+[INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
+[INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 93, dropped at most 0
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.29 m away, walked 0.21 m, arrived at 0.40 m/s, stopped 0.08 m and 40 degrees off
+[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: 1.2 m: 0.00, 0.9 m: 0.00, 0.6 m: 0.00, 0.3 m: 0.00; curved in: false
 [INFO] [ZED_BankHeist] pickup: starting the animation 0.000 m and -0.0 degrees off the spot (lined up 1 time(s))
 [INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
 [INFO] [ZED_BankHeist] pickup: exit_front played backwards
 [INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
-[WARN] perf hitch: severe 70162us top vise-luau 69881us, vise-compat-vicehook 233us, vise-menu 41us
+[WARN] perf hitch: severe 38156us top vise-luau 37851us, vise-compat-vicehook 215us, vise-menu 81us
 [INFO] [ZED_BankHeist] anim: putaway phase 0.51 at frame 24
 [INFO] [ZED_BankHeist] pickup: putaway played=true, ~41 frames
 [INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
@@ -226,9 +272,156 @@
 [WARN] game ui picture: decoded first=#FFFFFF00 checksum=0x50C1C037 (16777216 bytes)
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\drill.png' as 'ZED_Bank_ring_drill' 256x256 key=0x03B897C5D04166CE
 [WARN] game ui picture: decoded first=#00000000 checksum=0xDBF39F42 (262144 bytes)
-[INFO] vise-menu: using a native DirectComposition surface for the D3D11 overlay
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 72, dropped at most 0
-[INFO] script ticks: 298 in the last 10 s (29.8 Hz, every game frame); 1056 game script contexts passed over (no resource container)
-[INFO] [ZED_BankHeist] hold: showing Drill 1: move 0.00 0.00 0.00, turn 0 0 0
-[INFO] [ZED_BankHeist] Drill in hand: Drill 1: move 0.00 0.00 0.00, turn 0 0 0
-[INFO] script ticks: 301 in the last 10 s (30.1 Hz, every game frame); 0 game script contexts passed over (no resource container)
+[INFO] [ZED_BankHeist] hold: showing Drill 2: move -0.02 0.00 0.00, turn 0 0 -165
+[INFO] [ZED_BankHeist] Drill in hand: Drill 2: move -0.02 0.00 0.00, turn 0 0 -165
+[INFO] [ZED_BankHeist] hold: showing Impact driver: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Impact driver: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] hold: showing Nail gun: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: Nail gun: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] hold: showing The original vault drill: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 0.00, turn 0 0 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 115, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.02, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.04, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.06, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.08, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.10, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.12, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.14, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.16, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.18, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.20, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.22, turn 0 0 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 117, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.02 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.24, turn 0 0 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 117, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move -0.02 0.00 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.00 0.00 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.02 0.00 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.04 0.00 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.06 0.00 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 15 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn -15 15 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 123, dropped at most 0
+[WARN] perf hitch: severe 1824065us top vise-menu 1822920us, vise-luau 954us, vise-compat-vicehook 182us
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 15 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 0 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 -15 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 -30 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 -45 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 -60 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 -75 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.08 0.00 -0.24, turn 0 -90 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.10 0.00 -0.24, turn 0 -90 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.12 0.00 -0.24, turn 0 -90 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.12 0.00 -0.24, turn 0 -75 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.12 0.00 -0.24, turn 0 -90 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.12 0.00 -0.24, turn 0 -105 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.12 0.00 -0.24, turn 0 -120 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 123, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.12 0.00 -0.24, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.14 0.00 -0.24, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.00 -0.24, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.24, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.04 -0.24, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.24, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.22, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.20, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.18, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.16, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.14, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.12, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.10, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.08, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.06, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.04, turn 0 -135 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 123, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 -0.02, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.00, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.02, turn 0 -135 0
+[WARN] perf hitch: severe 16860us top vise-menu 15947us, vise-luau 678us, vise-compat-vicehook 220us
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.04, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.06, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.08, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.10, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.12, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.14, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.16, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.18, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.20, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.22, turn 0 -135 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 123, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.14 0.02 0.22, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.12 0.02 0.22, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.14 0.02 0.22, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.02 0.22, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn -15 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn 0 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn -15 -135 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 125, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn -15 -120 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn -15 -135 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn -15 -135 -15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn -15 -135 15
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 129, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.24, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.22, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.20, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.18, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.02 0.20, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.00 0.22, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.04 0.22, turn -15 -135 15
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 127, dropped at most 0
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.06 0.22, turn -15 -135 15
+[WARN] perf hitch: severe 242681us top vise-menu 241775us, vise-luau 675us, vise-compat-vicehook 225us
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.18 0.08 0.22, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.16 0.08 0.22, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.14 0.08 0.22, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.12 0.08 0.22, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.10 0.08 0.22, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: The original vault drill: move 0.10 0.08 0.20, turn -15 -135 15
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 127, dropped at most 0
+[INFO] [ZED_BankHeist] hold: saved The original vault drill: move 0.10 0.08 0.20, turn -15 -135 15
+[INFO] [ZED_BankHeist] Drill in hand: Saved. The original vault drill is now Yasmani's drill.
+[INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
+[INFO] [ZED_BankHeist] settings: vault kit put back on the counter
+[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
+[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 28422 (PH_R_Hand) -> -1
+[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
+[INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
+[INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.02 m away, walked 0.00 m, arrived at 0.00 m/s, stopped 0.02 m and -36 degrees off
+[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: ; curved in: false
+[INFO] [ZED_BankHeist] pickup: starting the animation 0.000 m and -0.0 degrees off the spot (lined up 1 time(s))
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.47 (hand reached it), hand 0.28 m away, closest 0.26 m
+[INFO] [ZED_BankHeist] pickup: exit_front played backwards
+[INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
+[INFO] [ZED_BankHeist] anim: putaway phase 0.50 at frame 23
+[INFO] [ZED_BankHeist] pickup: putaway played=true, ~40 frames
+[INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 117, dropped at most 0
+[INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
+[INFO] [ZED_BankHeist] settings: vault kit put back on the counter
+[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.00 m away, walked 0.00 m, arrived at 0.00 m/s, stopped 0.00 m and -0 degrees off
+[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: ; curved in: false
+[INFO] [ZED_BankHeist] pickup: starting the animation 0.000 m and -0.0 degrees off the spot (lined up 1 time(s))
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.10 (hand reached it), hand 0.12 m away, closest 0.10 m
+[INFO] [ZED_BankHeist] pickup: exit_front played backwards
+[INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
+[INFO] [ZED_BankHeist] anim: putaway phase 0.51 at frame 23
+[INFO] [ZED_BankHeist] pickup: putaway played=true, ~39 frames
+[INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
+[INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
+[INFO] [ZED_BankHeist] settings: vault kit put back on the counter
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.13 m away, walked 0.05 m, arrived at 0.22 m/s, stopped 0.08 m and -20 degrees off
+[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: 1.2 m: 0.00, 0.9 m: 0.00, 0.6 m: 0.00, 0.3 m: 0.00; curved in: false
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.10 (hand reached it), hand 0.12 m away, closest 0.10 m
+[INFO] [ZED_BankHeist] anim: putaway phase 0.50 at frame 22
+[INFO] [ZED_BankHeist] pickup: putaway played=true, ~38 frames
