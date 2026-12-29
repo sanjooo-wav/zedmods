@@ -13,7 +13,7 @@
 [INFO] VISE::_SET_UPDATE_REMINDER ready
 [INFO] phone comms: notifications, sms, and calls registered
 [INFO] live native handler verification: verified=6829, skipped=0
-[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 1047 ms
+[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 1034 ms
 [INFO] save blob: waiting for the runner's own save functions
 [INFO] vehicle search guard installed (a vehicle without all its parts counts as one that does not fit)
 [INFO] IS_PED_ON_FOOT component guard installed
@@ -100,7 +100,8 @@
 [INFO] game ui map rows: ready
 [INFO] game ui surfaces: hud=ready (types 0,1,3,4,6,7,8,11,12; verified 15 of 15); prompt=ready (verified 2 of 2); groups=prompts; pictures=ready (verified 10 of 10, override=ready); text=ready; pages=ready (verified 6 of 6); radio=ready (verified 2 of 2); phone=ready (verified 14 of 14); phone_app_events=ready; phone_contacts=ready; phone_call_screen=ready; phone_grid_v1=ready; map=ready (verified 24 of 24); map_sprites=ready (verified 17 of 17); map_rows=ready (verified 24 of 24); pause/settings=ready
 [INFO] attached ViceHook compatibility bridge from 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\ViceHook.dll'
-[INFO] ZED_Bank_alarm_guard: vault alarm hook active
+[WARN] hook at image+0x446a810 refused: the process's threads could not be suspended for the patch
+[WARN] ZED_Bank_alarm_guard: could not hook the vault alarm (status 7) - not active
 [INFO] ZED_Bank_big_heist: marker to place: ready (+0x3CD0560)
 [INFO] ZED_Bank_big_heist: marker to place + index: ready (+0x3CD0510)
 [INFO] ZED_Bank_big_heist: light a place up: ready (+0x3E907E0)
@@ -125,7 +126,7 @@
 [INFO] [vise-vfs] initial scan: 3512 loose override(s) across 2 mount(s) [audio:/, homestead:/] (75886 KB)
 [INFO] [vise-vfs] patch scan: 0 file(s), 0 target(s), 0 conflict(s), 0 binary-skip(s)
 [INFO] [vise-vfs] initial stream scan: 0 stream asset(s) (0 KB, ignored=0)
-[INFO] [vise-vfs] startup_ms=1513 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
+[INFO] [vise-vfs] startup_ms=1348 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
 [INFO] [vise-vfs] deferring fiDevice hook (local_device_not_ready); waiting for fiDeviceLocal
 [INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
 [INFO] [vise-vfs] registered submenu inside vise-menu Extensions
@@ -149,9 +150,9 @@
 [INFO] game backdrop: data/ttdb/ui/ttdb_ui.ttpf not located; using gradient fallback
 [INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
 [INFO] DX12 overlay probe deferred until the first script tick plus 2000 ms (avoids the NVIDIA boot shader-compile deadlock)
-[INFO] [vise-vfs] startup_ms=7846 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
+[INFO] [vise-vfs] startup_ms=7627 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
 [INFO] [vise-vfs] hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
-[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 6326 ms after plugin load
+[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 6274 ms after plugin load
 [INFO] save blob: installed over the runner's save functions
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions.legacy.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions.legacy.awc
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions_booms.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions_booms.awc
@@ -170,11 +171,12 @@
 [WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
 [INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, new generation
 [INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, same load
-[INFO] [vise-menu] live tick active: ped=(0xF50D7C86CC5D1853,0x200016B3436D1) pos=(-1183.1,101.7,1.2) clock=11:39 base=0x7FF6E8E20000 weathers=168
+[INFO] [vise-menu] live tick active: ped=(0x37BD2172B9A30E27,0x200016B34394B) pos=(-1183.1,101.7,1.2) clock=11:39 base=0x7FF6E8E20000 weathers=168
 [INFO] [vise-textures] vise-textures 0.1.0 loaded (GTA VI 1.0.2.1 / VISE)
 [INFO] [vise-textures] textures folder: C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\textures (0 .dgtex file(s))
 [INFO] [vise-textures] standby: no .dgtex texture files in mods/textures or packages (nothing hooked)
-[WARN] perf hitch: severe 70225us top vise-luau 34372us, vise-menu 27323us, vise-compat-vicehook 8364us
+[WARN] perf hitch: severe 61870us top vise-luau 32131us, vise-menu 26921us, vise-textures 2146us
+[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B12C00000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
 [INFO] Frame generation safe mode: VISE did not patch IDXGISwapChain::Present/Present1 or ID3D12CommandQueue::ExecuteCommandLists on the shared dxgi.dll/d3d12.dll vtables (VODKA Page Up upscaler, sl.interposer.dll, DLSS-G, FSR3 frame generation, or XeSS-FG). VISE Menu keeps drawing on the external D3D11 overlay. Set frame_gen_compat = off in vise.ini to force the in-process DX12 hook (that turns frame generation off).
 [INFO] External HUD fallback active: vise.ui and native HUD callbacks will render through VISE Menu's external D3D11 overlay
 [INFO] [ZED_BankHeist] settings file ZED_Bank_settings.luau loaded
@@ -193,22 +195,24 @@
 [WARN] game ui picture: decoded first=#00000000 checksum=0x1674FCA1 (4194304 bytes)
 [INFO] [ZED_BankHeist] [Big One] map: the big bank is marked, look high, number 140033, box 3
 [INFO] [ZED_BankHeist] save-load fix: kit set to 4 charges
-[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B11800000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\arrow_spin.png' as 'ui_kit_ZED_Bank_images_arrow_spin_png' 1024x1024 key=0xBB60BCFCBAF6E920
 [WARN] game ui picture: decoded first=#00000000 checksum=0x55A6BE19 (4194304 bytes)
 [INFO] [ZED_BankHeist] controller: connected=true backend=hid type=dualshock name=DualShock Controller
-[WARN] game ui atlas: built 2048x1024 from the game's files: 8 fonts, 976 glyphs, 39 icons, 15 shapes in 945 ms
+[WARN] game ui atlas: built 2048x1024 from the game's files: 8 fonts, 976 glyphs, 39 icons, 15 shapes in 932 ms
 [INFO] ui_kit: text and buttons now in the game's own font and icons (0x600655CEC00C9C6C)
-[INFO] script ticks: 277 in the last 10 s (27.7 Hz, every game frame); 1481 game script contexts passed over (no resource container)
-[WARN] perf hitch: severe 22881us top vise-luau 22602us, vise-compat-vicehook 228us, vise-menu 44us
-[INFO] script ticks: 203 in the last 10 s (20.3 Hz, every game frame); 3357 game script contexts passed over (no resource container)
-[INFO] ui_kit: last 600 ticks: 1 game frames without a tick, most pieces in a frame 0, dropped at most 0
-[INFO] script ticks: 244 in the last 10 s (24.4 Hz, every game frame); 2423 game script contexts passed over (no resource container)
-[INFO] script ticks: 279 in the last 10 s (27.9 Hz, every game frame); 553 game script contexts passed over (no resource container)
-[WARN] perf hitch: severe 23176us top vise-menu 22432us, vise-luau 512us, vise-compat-vicehook 220us
-[INFO] vise-menu: using a native DirectComposition surface for the D3D11 overlay
+[INFO] script ticks: 272 in the last 10 s (27.2 Hz, every game frame); 1538 game script contexts passed over (no resource container)
+[INFO] script ticks: 201 in the last 10 s (20.1 Hz, every game frame); 2910 game script contexts passed over (no resource container)
+[WARN] perf hitch: severe 16760us top vise-luau 16423us, vise-compat-vicehook 260us, vise-menu 66us
+[WARN] game ui phone: home registered home=0000000298BCAD78
+[WARN] game ui phone: grid clear field=0000000298BCADA0 home=0000000298BCAD78
+[WARN] game ui phone: grid clear field=0000000298BCADA8 home=0000000298BCAD78 (not home+0x28)
 [INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 0, dropped at most 0
-[INFO] script ticks: 291 in the last 10 s (29.1 Hz, every game frame); 376 game script contexts passed over (no resource container)
+[INFO] script ticks: 192 in the last 10 s (19.2 Hz, every game frame); 5770 game script contexts passed over (no resource container)
+[INFO] script ticks: 246 in the last 10 s (24.6 Hz, every game frame); 1476 game script contexts passed over (no resource container)
+[INFO] vise-menu: using a native DirectComposition surface for the D3D11 overlay
+[INFO] script ticks: 277 in the last 10 s (27.7 Hz, every game frame); 558 game script contexts passed over (no resource container)
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 0, dropped at most 0
+[INFO] script ticks: 291 in the last 10 s (29.1 Hz, every game frame); 214 game script contexts passed over (no resource container)
 [INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
 [INFO] [ZED_BankHeist] settings: vault kit put back on the counter
 [INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
@@ -216,16 +220,17 @@
 [INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
 [INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
 [INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
-[INFO] script ticks: 296 in the last 10 s (29.6 Hz, every game frame); 0 game script contexts passed over (no resource container)
-[INFO] [ZED_BankHeist] pickup: at the desk (step back), started 0.45 m away, walked 2.89 m, arrived at 0.42 m/s, stopped 0.06 m and 1 degrees off
-[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: 1.2 m: 0.00, 0.9 m: 0.34, 0.6 m: 0.71, 0.3 m: 0.71; curved in: true
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.99 m away, walked 1.25 m, arrived at 0.97 m/s, stopped 0.08 m and -10 degrees off
+[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: 1.2 m: 0.68, 0.9 m: 0.93, 0.6 m: 0.78, 0.3 m: 1.01; curved in: true
 [INFO] [ZED_BankHeist] pickup: starting the animation 0.000 m and -0.0 degrees off the spot (lined up 1 time(s))
 [INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
 [INFO] [ZED_BankHeist] pickup: exit_front played backwards
 [INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
-[WARN] perf hitch: severe 44041us top vise-luau 43544us, vise-compat-vicehook 394us, vise-menu 93us
+[INFO] [ZED_BankHeist] pickup: the two holds are not joined yet (menu Drill in hand, step 4), switching once
+[WARN] perf hitch: severe 34048us top vise-luau 33667us, vise-compat-vicehook 274us, vise-menu 97us
 [INFO] [ZED_BankHeist] anim: putaway phase 0.50 at frame 24
-[INFO] [ZED_BankHeist] pickup: putaway played=true, ~41 frames
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] [ZED_BankHeist] pickup: putaway played=true, ~42 frames
 [INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\ring_fill.png' as 'ZED_Bank_ring_fill' 2048x2048 key=0xED6CD542C7BD3C77
 [WARN] game ui picture: decoded first=#FFFFFF00 checksum=0xD3690646 (16777216 bytes)
@@ -233,176 +238,6 @@
 [WARN] game ui picture: decoded first=#FFFFFF00 checksum=0x50C1C037 (16777216 bytes)
 [WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\drill.png' as 'ZED_Bank_ring_drill' 256x256 key=0x03B897C5D04166CE
 [WARN] game ui picture: decoded first=#00000000 checksum=0xDBF39F42 (262144 bytes)
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
-[INFO] [ZED_BankHeist] hold: showing The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 15
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 15
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 15
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 145, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 30
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 45
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 30
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 15
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 30
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 45
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 60
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 60
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 60
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 60
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 60
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 60
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 60
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 75
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 145, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 90
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 105
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 120
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 105
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 120
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -120 135
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -135 135
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 135
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 150
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 -180
-[INFO] [ZED_BankHeist] hold: showing The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 -180
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 149, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -15 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn -30 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 0 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 15 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 30 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 45 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 60 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 75 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 90 -150 -180
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 149, dropped at most 0
-[INFO] [ZED_BankHeist] hold: showing The original vault drill, put-away: move 0.10 0.08 0.20, turn 90 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 90 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 75 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 90 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 105 -135 -180
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 149, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.18, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.20, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.22, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.24, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.26, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.28, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.30, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.30, turn 90 -150 -180
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 149, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 0.30, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.08 0.30, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.30, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.32, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.30, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.28, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.26, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.24, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.22, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.20, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.18, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.16, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.14, turn 105 -150 -180
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 149, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.12, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.10, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.08, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.06, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 0.02, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 -0.00, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 -0.02, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.10 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.12 0.08 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.10 0.08 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.08 0.08 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.06 0.08 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.04 0.08 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.04 0.10 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.04 0.12 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.04 0.14 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.04 0.16 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move 0.02 0.16 -0.04, turn 105 -150 -180
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 151, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.00 0.16 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.02 0.16 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.02 0.18 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.02 0.20 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.20 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.06 0.20 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.06 0.20 -0.04, turn 120 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.06 0.20 -0.04, turn 105 -150 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.06 0.20 -0.04, turn 105 -135 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.06 0.20 -0.04, turn 105 -150 -180
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 153, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.06 0.20 -0.04, turn 105 -150 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.06 0.20 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.08 0.20 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.08 0.22 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.08 0.20 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.08 0.18 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.08 0.16 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.06 0.16 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.16 -0.04, turn 105 -165 -165
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 153, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 120 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 135 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 150 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 135 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 120 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 105 -165 -165
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 153, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 105 -150 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 105 -165 -150
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.14 -0.04, turn 105 -180 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.04, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.00, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -165 -165
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 153, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -165 -180
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -165 -165
-[INFO] [ZED_BankHeist] Drill in hand: Small steps
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -165 -160
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -165 -155
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 153, dropped at most 0
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -165 -160
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -170 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -160 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 110 -160 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 105 -160 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 100 -160 -165
-[INFO] [ZED_BankHeist] Drill in hand: The original vault drill, put-away: move -0.04 0.12 -0.02, turn 95 -160 -165
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 153, dropped at most 0
-[INFO] [ZED_BankHeist] hold: saved The original vault drill, put-away: move -0.04 0.12 -0.02, turn 95 -160 -165
-[INFO] [ZED_BankHeist] Drill in hand: Saved. The original vault drill is now Yasmani's drill.
-[INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
-[INFO] [ZED_BankHeist] settings: vault kit put back on the counter
-[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
-[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 28422 (PH_R_Hand) -> -1
-[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
-[INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
-[INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
-[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.27 m away, walked 0.19 m, arrived at 0.54 m/s, stopped 0.08 m and -59 degrees off
-[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: 1.2 m: 0.00, 0.9 m: 0.00, 0.6 m: 0.00, 0.3 m: 0.00; curved in: false
-[INFO] [ZED_BankHeist] pickup: starting the animation 0.000 m and -0.0 degrees off the spot (lined up 1 time(s))
-[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
-[INFO] [ZED_BankHeist] pickup: exit_front played backwards
-[INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
-[INFO] [ZED_BankHeist] pickup: gliding to the put-away hold
-[INFO] [ZED_BankHeist] anim: putaway phase 0.50 at frame 24
-[INFO] [ZED_BankHeist] pickup: putaway played=true, ~41 frames
-[INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
-[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 151, dropped at most 0
 [INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
 [INFO] [ZED_BankHeist] settings: vault kit put back on the counter
 [INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
@@ -413,17 +248,522 @@
 [INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.00 m away, walked 0.00 m, arrived at 0.00 m/s, stopped 0.00 m and -0 degrees off
 [INFO] [ZED_BankHeist] pickup: speed on the way in m/s: ; curved in: false
 [INFO] [ZED_BankHeist] pickup: starting the animation 0.000 m and -0.0 degrees off the spot (lined up 1 time(s))
-[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.10 (hand reached it), hand 0.13 m away, closest 0.09 m
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.10 (hand reached it), hand 0.12 m away, closest 0.10 m
 [INFO] [ZED_BankHeist] pickup: exit_front played backwards
 [INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
-[INFO] [ZED_BankHeist] pickup: gliding to the put-away hold
+[INFO] [ZED_BankHeist] pickup: the two holds are not joined yet (menu Drill in hand, step 4), switching once
 [INFO] [ZED_BankHeist] anim: putaway phase 0.51 at frame 25
 [INFO] [ZED_BankHeist] pickup: putaway played=true, ~42 frames
 [INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] [ZED_BankHeist] Bank Heist Mod: The drill is back at Yasmani's counter.
+[INFO] [ZED_BankHeist] settings: vault kit put back on the counter
+[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
+[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 28422 (PH_R_Hand) -> -1
+[INFO] [ZED_BankHeist] hand drill: GET_PED_BONE_INDEX 57005 (SKEL_R_Hand) -> -1
+[INFO] [ZED_BankHeist] hand drill: BY_NAME PH_R_Hand -> 386
+[INFO] [ZED_BankHeist] hand drill: BY_NAME SKEL_R_Hand -> 342
 [INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.00 m away, walked 0.00 m, arrived at 0.00 m/s, stopped 0.00 m and -0 degrees off
 [INFO] [ZED_BankHeist] pickup: speed on the way in m/s: ; curved in: false
-[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
-[INFO] [ZED_BankHeist] pickup: gliding to the put-away hold
+[INFO] [ZED_BankHeist] pickup: starting the animation 0.000 m and -0.0 degrees off the spot (lined up 1 time(s))
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.10 (hand reached it), hand 0.13 m away, closest 0.10 m
+[INFO] [ZED_BankHeist] pickup: exit_front played backwards
+[INFO] [ZED_BankHeist] pickup: enter_back_rf played backwards
+[INFO] [ZED_BankHeist] pickup: the two holds are not joined yet (menu Drill in hand, step 4), switching once
 [INFO] [ZED_BankHeist] anim: putaway phase 0.51 at frame 24
 [INFO] [ZED_BankHeist] pickup: putaway played=true, ~40 frames
+[INFO] [ZED_BankHeist] pickup: the drill went into the bag (simple pickup)
 [INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.00 m away, walked 0.00 m, arrived at 0.00 m/s, stopped 0.00 m and -0 degrees off
+[INFO] [ZED_BankHeist] pickup: speed on the way in m/s: ; curved in: false
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.10 (hand reached it), hand 0.13 m away, closest 0.10 m
+[INFO] [ZED_BankHeist] anim: putaway phase 0.52 at frame 25
+[INFO] [ZED_BankHeist] pickup: putaway played=true, ~42 frames
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] [ZED_BankHeist] pickup: at the desk (straight), started 0.00 m away, walked 0.00 m, arrived at 0.00 m/s, stopped 0.00 m and 0 degrees off
+[INFO] [ZED_BankHeist] pickup: starting the animation 0.000 m and 0.0 degrees off the spot (lined up 1 time(s))
+[INFO] [ZED_BankHeist] pickup: drill taken in exit_front at 0.11 (hand reached it), hand 0.12 m away, closest 0.10 m
+[INFO] [ZED_BankHeist] anim: putaway phase 0.50 at frame 23
+[INFO] [ZED_BankHeist] pickup: putaway played=true, ~40 frames
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 91, dropped at most 0
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 0, dropped at most 0
+[INFO] [ZED_BankHeist] [Big One] cards: s3_card lies on spot 2 of 4
+[INFO] [ZED_BankHeist] [Big One] cards: s1_card lies on spot 5 of 5
+[INFO] [ZED_BankHeist] [Big One] people: free places in the game: 517
+[WARN] [ViceHook] slow tick (us) extended 16 raster 6 focus/scripts 5 keyboard 0 pad 457010 flow/HUD 5
+[WARN] perf hitch: severe 806808us top vise-compat-vicehook 804328us, vise-luau 2444us, vise-menu 31us
+[INFO] [ZED_BankHeist] door ESP hud: frame 1, 26 door(s) in range, 20 on screen
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 1 (-942.1, -1250.1): id 0xAFCA04AAA63095FE, was locked: true
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 2 (-942.4, -1249.4): id 0x4F87F04A02F6797F, was locked: true
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 3 (-941.8, -1248.1): id 0xE51D3E2AC63E1A06, was locked: true
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 4 (-940.6, -1246.0): id 0xE12AD4A2DF65331D, was locked: true
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 5 (-941.2, -1246.1): id 0x3CD636624D9C8DF9, was locked: true
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 6 (-943.0, -1252.2): id 0x9DD21EB3DF735384, was locked: true
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 7 (-943.0, -1252.2): id 0x9DD21EB3DF735384, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 8 (-943.1, -1251.5): id 0x998B059845224740, was locked: true
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 9 (-956.9, -1217.2): id 0xFF6A138D1BA5A908, was locked: true
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 10 (-956.5, -1217.9): id 0x97D4948F31F54438, was locked: true
+[INFO] [ZED_BankHeist] [Big One] doors: D12 id 0xE12AD4A2DF65331D UNLOCKED | opens with: FREE | mark -940.63, -1245.99, 4.92 heading 1.22 | door -941.13, -1245.28, 5.06 | offset -0.50, 0.71, 0.14 | object 0x776FF18B7D8F42CA
+[INFO] [ZED_BankHeist] [Big One] people: Office worker 2 (s_m_x_aa_officeworkermid_00) at -949.89, -1239.47, 9.62: there
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 1 (-942.1, -1250.1): id 0xAFCA04AAA63095FE, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 2 (-942.4, -1249.4): id 0x4F87F04A02F6797F, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 3 (-941.8, -1248.1): id 0xE51D3E2AC63E1A06, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 4 (-940.6, -1246.0): id 0xE12AD4A2DF65331D, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 5 (-941.2, -1246.1): id 0x3CD636624D9C8DF9, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 6 (-943.0, -1252.2): id 0x9DD21EB3DF735384, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 8 (-943.1, -1251.5): id 0x998B059845224740, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 9 (-956.9, -1217.2): id 0xFF6A138D1BA5A908, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 10 (-956.5, -1217.9): id 0x97D4948F31F54438, was locked: false
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 11 (-950.2, -1255.9): id 0x78BC048F40BFE264, was locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D1 (0x297343510066462D) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D2 (0xDCF99067DB82602A) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D3 (0xD642DE00A0013BD6) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D8 (0xC74907AC49F4933E) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: X3 (0xA8922091492D71AA) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: snap gun in the inventory: true (inventory -1073741822, count 1)
+[INFO] [ZED_BankHeist] [Big One] people: Office worker 2 reached point 1 after 1 s
+[INFO] [ZED_BankHeist] [Big One] doors: D19 id 0x9DD21EB3DF735384 UNLOCKED | opens with: FREE | mark -943.05, -1252.18, 4.92 heading 1.82 | door -943.74, -1252.47, 5.06 | offset -0.69, -0.29, 0.14 | object 0x6A875A7B934CF8CB
+[INFO] [ZED_BankHeist] [Big One] doors: D16 id 0xAFCA04AAA63095FE UNLOCKED | opens with: FREE | mark -942.06, -1250.12, 4.92 heading 1.37 | door -942.99, -1250.39, 5.06 | offset -0.92, -0.26, 0.14 | object 0x6A875A7B934CF8CB
+[INFO] [ZED_BankHeist] [Big One] doors: D13 id 0x3CD636624D9C8DF9 UNLOCKED | opens with: FREE | mark -941.18, -1246.11, 4.92 heading 1.49 | door -941.47, -1246.22, 5.06 | offset -0.29, -0.11, 0.14 | object 0x6A875A7B934CF8CB
+[INFO] [ZED_BankHeist] [Big One] doors: D23 id 0x97D4948F31F54438 UNLOCKED | opens with: FREE | mark -956.52, -1217.94, 4.89 heading 2.12 | door -956.65, -1218.14, 5.06 | offset -0.14, -0.21, 0.16 | object 0x6A875A7B934CF8CB
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 11 (-950.2, -1255.9): id 0x78BC048F40BFE264, was locked: false
+[INFO] [ZED_BankHeist] [Big One] doors: D17 id 0x998B059845224740 UNLOCKED | opens with: FREE | mark -943.14, -1251.52, 4.92 heading 0.82 | door -943.40, -1251.53, 5.06 | offset -0.26, -0.01, 0.14 | object 0x776FF18B7D8F42CA
+[INFO] [ZED_BankHeist] [Big One] doors: D14 id 0xE51D3E2AC63E1A06 UNLOCKED | opens with: FREE | mark -941.76, -1248.12, 4.92 heading 0.98 | door -942.22, -1248.30, 5.06 | offset -0.46, -0.18, 0.14 | object 0x6A875A7B934CF8CB
+[INFO] [ZED_BankHeist] [Big One] doors: D15 id 0x4F87F04A02F6797F UNLOCKED | opens with: FREE | mark -942.39, -1249.43, 4.92 heading 1.26 | door -942.64, -1249.44, 5.06 | offset -0.26, -0.02, 0.14 | object 0x776FF18B7D8F42CA
+[INFO] ui_kit: last 600 ticks: 837 game frames without a tick, most pieces in a frame 230, dropped at most 0
+[INFO] [vise-menu] God Mode ON
+[INFO] [ZED_BankHeist] [Big One] people: Guard 4 (s_f_x_aa_securityguard_00) at -953.79, -1241.44, 5.63: there
+[INFO] [vise-vfs] redirect audio:/sfx/core.weapons/gun_shot_pistol_civilian.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.weapons\gun_shot_pistol_civilian.awc
+[INFO] [ZED_BankHeist] [Big One] doors: D24 id 0xFF6A138D1BA5A908 UNLOCKED | opens with: FREE | mark -956.88, -1217.21, 4.89 heading 2.79 | door -957.60, -1217.80, 5.06 | offset -0.72, -0.59, 0.17 | object 0x776FF18B7D8F42CA
+[INFO] [ZED_BankHeist] [Big One] people: Guard 16 (s_f_x_aa_securityguard_00) at -959.57, -1226.12, -1.13: there
+[INFO] [ZED_BankHeist] [Big One] cards: D4 (0x67EF44D47631B019) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D7 (0x1834F2DFE7389791) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] people: Guard 7 (s_m_x_aa_securityguard_00) at -960.23, -1233.89, 9.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 3 (s_m_x_aa_securityguard_00) at -956.30, -1247.22, 5.63: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 7 (a_f_x_aa_genpop_casual_mixed_mid_00) at -962.53, -1242.79, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Bank teller 3 (s_f_x_aa_banktellermid_00) at -964.57, -1240.74, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Bank teller 4 (s_m_x_aa_banktellermid_00) at -966.00, -1241.40, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 8 (a_m_x_aa_genpop_casual_mixed_mid_00) at -964.90, -1244.39, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 9 (a_f_x_aa_daywearelegant_mixed_mixed_high_00) at -960.19, -1248.20, 4.83: there
+[WARN] game ui phone: home registered home=0000000298BCBEB8
+[WARN] game ui phone: call screen registered screen=00000002988104C0
+[WARN] game ui phone: grid clear field=0000000298BCBEE8 home=0000000298BCBEB8 (not home+0x28)
+[WARN] game ui phone: call screen unregistered
+[WARN] game ui phone: call screen registered screen=0000000298D81278
+[INFO] [ZED_BankHeist] door ESP hud: frame 600, 103 door(s) in range, 81 on screen
+[INFO] [ZED_BankHeist] [Big One] people: Customer 9 (woman), sitting by clip, held: playing true, then true; head -9.00 before, -9.00 after, body moved 0.00: sits, as far as I can tell
+[INFO] [ZED_BankHeist] [Big One] people: Customer 8 reached point 1 after 0 s
+[INFO] [ZED_BankHeist] [Big One] people: Customer 7 reached point 1 after 1 s
+[INFO] [ZED_BankHeist] [Big One] people: Guard 5 (s_m_x_aa_securityguardbank_00) at -974.55, -1237.42, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 6 (s_f_x_aa_securityguardbank_00) at -971.14, -1226.17, 9.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 18 (s_f_x_aa_securityguardbank_00) at -967.80, -1231.05, -0.18: there
+[WARN] game ui phone: grid clear field=0000000298BCBEE0 home=0000000298BCBEB8
+[WARN] game ui phone: call screen unregistered
+[INFO] [ZED_BankHeist] [Big One] people: Customer 6 (a_m_x_aa_daywearelegant_mixed_mixed_high_00) at -968.18, -1246.00, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 3 (a_f_x_aa_genpop_casual_mixed_mid_00) at -966.15, -1248.15, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] doors: D11 id 0x48A9767753BFA9F2 LOCKED | opens with: SEC CARD / SNAP / KICK | mark -983.45, -1238.36, -0.17 heading 3.12 | door -983.95, -1238.80, -0.02 | offset -0.50, -0.44, 0.15 | object 0xBDC525B136897A0E
+[INFO] [ZED_BankHeist] [Big One] people: Customer 5 (a_f_x_aa_daywearelegant_mixed_mixed_high_00) at -969.58, -1246.99, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Bank teller 2 (s_m_x_aa_banktellerhigh_00) at -960.14, -1250.26, 4.81: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 17 (s_m_x_aa_privatesecurityhighend_00) at -966.94, -1235.06, -0.18: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 3 reached point 1 after 0 s
+[INFO] [ZED_BankHeist] [Big One] people: Customer 2 (a_m_x_aa_daywearelegant_mixed_mixed_high_00) at -966.56, -1249.47, 5.63: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 15 (g_m_m_penthouse_security_00) at -963.67, -1237.60, -0.18: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 6 reached point 1 after 1 s
+[INFO] [ZED_BankHeist] [Big One] doors: D1 id 0x297343510066462D LOCKED | opens with: SEC CARD | mark -965.64, -1237.00, -0.18 heading 5.93 | door -965.30, -1236.36, -0.02 | offset 0.34, 0.65, 0.15 | object 0xA33D245F64A18E91
+[INFO] [ZED_BankHeist] [Big One] doors: D2 id 0xDCF99067DB82602A LOCKED | opens with: SEC CARD | mark -965.86, -1236.49, -0.18 heading 0.25 | door -966.24, -1236.01, -0.02 | offset -0.38, 0.47, 0.15 | object 0x274FC1187CE420DE
+[INFO] [ZED_BankHeist] [Big One] doors: D22 id 0xEC5AB3AA45A75C61 LOCKED | opens with: SEC CARD / KICK | mark -984.38, -1239.57, 5.62 heading 5.93 | door -983.95, -1238.80, 5.78 | offset 0.43, 0.77, 0.15 | object 0x05B9ED29B7CCAD3C
+[INFO] [ZED_BankHeist] [Big One] doors: D4 id 0x67EF44D47631B019 LOCKED | opens with: SEC CARD / SNAP / KICK | mark -972.67, -1233.88, -0.18 heading 0.15 | door -972.71, -1233.33, -0.02 | offset -0.04, 0.55, 0.15 | object 0xDA9918279DEC0014
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 230, dropped at most 0
+[INFO] [ZED_BankHeist] [Big One] cards: our own model for s3_card did not load, using the game's keycard
+[INFO] [ZED_BankHeist] [Big One] cards: s3_card appeared after 1 frames
+[INFO] [ZED_BankHeist] [Big One] cards: s3_card (keycard 1) at -971.28, -1238.61, -0.37: there, size 0.054 x 0.086 x 0.004
+[INFO] [ZED_BankHeist] [Big One] people: Customer 2 reached point 1 after 0 s
+[INFO] [ZED_BankHeist] [Big One] people: Customer 5 reached point 1 after 1 s
+[INFO] [ZED_BankHeist] [Big One] people: Customer 4 (a_m_x_aa_genpop_casual_mixed_mid_00) at -970.59, -1249.42, 5.63: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 1 (a_f_x_aa_daywearelegant_mixed_mixed_high_00) at -966.93, -1251.15, 5.63: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 2 (s_f_x_aa_securityguardbank_00) at -964.82, -1252.08, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 1 (s_m_x_aa_securityguardbank_00) at -973.93, -1249.35, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 10 (a_m_x_aa_daywearelegant_mixed_mixed_high_00) at -962.67, -1253.18, 4.83: there
+[INFO] [ZED_BankHeist] [Big One] doors: D6 id 0x71EA9FE67FC66AB3 LOCKED | opens with: SEC CARD / SNAP / KICK | mark -975.93, -1242.37, -0.18 heading 5.56 | door -975.33, -1241.96, -0.02 | offset 0.60, 0.41, 0.15 | object 0x274FC1187CE420DE
+[INFO] [ZED_BankHeist] [Big One] doors: D5 id 0x5B4A4FB0F2B71D41 UNLOCKED | opens with: SEC CARD / SNAP / KICK | mark -976.65, -1242.48, -0.18 heading 5.93 | door -976.27, -1241.61, -0.02 | offset 0.37, 0.88, 0.15 | object 0xA33D245F64A18E91
+[INFO] [ZED_BankHeist] [Big One] doors: D7 id 0x1834F2DFE7389791 LOCKED | opens with: SEC CARD / SNAP / KICK | mark -969.02, -1243.61, -0.18 heading 6.15 | door -968.92, -1243.34, -0.02 | offset 0.10, 0.27, 0.15 | object 0xA33D245F64A18E91
+[INFO] [ZED_BankHeist] [Big One] doors: D3 id 0xD642DE00A0013BD6 LOCKED | opens with: SEC CARD / SNAP | mark -968.26, -1229.88, -0.16 heading 3.27 | door -968.34, -1230.13, -0.02 | offset -0.09, -0.25, 0.14 | object 0xDA9918279DEC0014
+[INFO] [ZED_BankHeist] [Big One] doors: D10 id 0x0F8A961FBD25E117 UNLOCKED | opens with: SERVER CARD / SNAP | mark -974.13, -1252.38, -0.18 heading 1.34 | door -974.94, -1252.54, -0.02 | offset -0.80, -0.16, 0.15 | object 0xF364A8A2FFC31C95
+[INFO] [ZED_BankHeist] [Big One] people: Walking guard 2 (g_m_m_penthouse_security_00) at -984.60, -1240.07, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Bank teller 6 (s_m_x_aa_banktellerhigh_00) at -971.73, -1252.41, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] eyes: Customer 2 noticed (gun), alarm in 4.5 s if nobody stops him
+[INFO] [ZED_BankHeist] [Big One] people: Customer 2 speaks (context 0x7544FF0B): call true, answer false
+[INFO] [ZED_BankHeist] Stop them: Stop them before they call it in.
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 5 noticed (gun), alarm in 3.5 s if nobody stops him
+[INFO] [ZED_BankHeist] [Big One] people: Office worker 3 (a_f_m_aa_corporate_formal_mixed_high_00) at -976.28, -1225.89, 9.62: there
+[INFO] [ZED_BankHeist] [Big One] doors: handle of D20: the door model puts it at { -950.05, -1256.67, 4.95 }
+[INFO] [ZED_BankHeist] [Big One] people: Bank teller 5 (s_f_x_aa_banktellerhigh_00) at -968.07, -1253.87, 5.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Customer 1 reached point 1 after 1 s
+[INFO] [ZED_BankHeist] [Big One] eyes: Customer 3 noticed (gun), alarm in 4.5 s if nobody stops him
+[INFO] [ZED_BankHeist] [Big One] eyes: Customer 4 noticed (gun), alarm in 4.5 s if nobody stops him
+[INFO] [ZED_BankHeist] [Big One] people: Bank teller 1 (s_f_x_aa_banktellerhigh_00) at -961.93, -1255.00, 4.81: there
+[INFO] [ZED_BankHeist] [Big One] doors: D8 id 0xC74907AC49F4933E LOCKED | opens with: SEC CARD / SNAP / KICK | mark -967.60, -1242.78, -0.18 heading 2.79 | door -967.97, -1243.68, -0.02 | offset -0.37, -0.90, 0.15 | object 0x274FC1187CE420DE
+[INFO] [ZED_BankHeist] [Big One] people: Guard 10 (s_f_x_aa_securityguardbank_00) at -969.16, -1230.88, 13.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 13 (s_m_x_aa_securityguardbank_00) at -971.74, -1239.90, -1.00: there
+[INFO] [ZED_BankHeist] [Big One] people: Guard 8 (s_f_x_aa_securityguard_00) at -976.53, -1245.45, 9.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Walking guard 2 reached point 1 after 1 s
+[INFO] [ZED_BankHeist] [Big One] people: Guard 14 (g_m_m_penthouse_security_00) at -965.88, -1243.67, -0.18: there
+[INFO] [ZED_BankHeist] [Big One] people: Office worker 1 (s_f_x_aa_officeworkermid_00) at -954.96, -1255.16, 9.62: there
+[INFO] [ZED_BankHeist] [Big One] doors: D20 id 0x78BC048F40BFE264 UNLOCKED | opens with: FREE | mark -950.15, -1255.87, 4.90 heading 2.79 | door -950.48, -1256.51, 5.06 | offset -0.33, -0.64, 0.15 | object 0x6C67DA0C1DDA48AF
+[INFO] [ZED_BankHeist] [Big One] doors: V1 id 0x2CBB0CADF6E3B17B LOCKED | opens with: CHARGE ONLY | mark -964.38, -1239.60, -0.18 heading 4.64 | door -963.71, -1239.83, 0.11 | offset 0.67, -0.23, 0.29 | object 0x35B017BFD2270403
+[INFO] [ZED_BankHeist] [Big One] people: Guard 19 (s_m_x_aa_privatesecurityhighend_00) at -974.11, -1253.63, -0.18: there
+[INFO] [ZED_BankHeist] [Big One] doors: handle of D25: the door model puts it at { -978.44, -1243.37, 45.59 }
+[INFO] [ZED_BankHeist] [Big One] people: Guard 9 (s_m_x_aa_securityguardbank_00) at -978.41, -1247.59, 13.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Office worker 5 (s_f_x_aa_officeworkermid_00) at -972.37, -1251.40, 13.62: there
+[INFO] [ZED_BankHeist] [Big One] doors: handle of D21: the door model puts it at { -967.77, -1261.32, 5.67 }
+[INFO] [ZED_BankHeist] [Big One] people: Office worker 4 (a_m_m_aa_corporate_formal_mixed_high_00) at -968.80, -1256.07, 13.62: there
+[INFO] [ZED_BankHeist] [Big One] people: Office worker 1 reached point 1 after 1 s
+[INFO] [ZED_BankHeist] [Big One] people: Walking guard 1 (s_m_x_aa_securityguardbank_00) at -959.82, -1232.53, 48.69: there
+[INFO] [ZED_BankHeist] [Big One] doors: D9 id 0xE40F84F197C16C80 UNLOCKED | opens with: SERVER CARD / SNAP | mark -973.69, -1251.89, -0.18 heading 1.22 | door -974.59, -1251.59, -0.02 | offset -0.90, 0.30, 0.15 | object 0xC5A84FD817039CE9
+[INFO] [ZED_BankHeist] [Big One] cards: our own model for s1_card did not load, using the game's keycard
+[INFO] [ZED_BankHeist] [Big One] cards: s1_card appeared after 1 frames
+[INFO] [ZED_BankHeist] [Big One] cards: s1_card (keycard 1) at -949.90, -1237.95, 9.44: there, size 0.054 x 0.086 x 0.004
+[INFO] [ZED_BankHeist] [Big One] doors: D21 id 0x3795C6E77E92B97F LOCKED | opens with: SEC CARD / SNAP / KICK | mark -967.72, -1262.07, 5.62 heading 5.93 | door -967.34, -1261.48, 5.78 | offset 0.38, 0.59, 0.15 | object 0x34C15115888BC6B2
+[INFO] [ZED_BankHeist] [Big One] doors: D25 id 0xB878EF67EC6782A1 LOCKED | opens with: SEC CARD / SNAP / KICK | mark -978.56, -1242.84, 45.54 heading 2.89 | door -978.87, -1243.22, 45.69 | offset -0.31, -0.38, 0.16 | object 0x47E8D1C8CC31B892
+[INFO] [ZED_BankHeist] [Big One] people: Office worker 5 reached point 1 after 2 s
+[INFO] [ZED_BankHeist] [Big One] cards: D25 (0xB878EF67EC6782A1) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D21 (0x3795C6E77E92B97F) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D22 (0xEC5AB3AA45A75C61) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] keypad at D22 (0xEC5AB3AA45A75C61): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] cards: D11 (0x48A9767753BFA9F2) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] keypad at D11 (0x48A9767753BFA9F2): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] cards: D6 (0x71EA9FE67FC66AB3) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D5 (0x5B4A4FB0F2B71D41) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] keypad at D5 (0x5B4A4FB0F2B71D41): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] keypad at D4 (0x67EF44D47631B019): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] keypad at D7 (0x1834F2DFE7389791): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] reader: 1 old one(s) removed: 0xEDE64EC706BAE140 0.06 m
+[INFO] [ZED_BankHeist] [Big One] keypad at D7#2 (0x1834F2DFE7389791): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] keypad at D3 (0xD642DE00A0013BD6): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] cards: D10 (0x0F8A961FBD25E117) needs card2, locked: true
+[INFO] [ZED_BankHeist] [Big One] cards: D9 (0xE40F84F197C16C80) needs card2, locked: true
+[INFO] [ZED_BankHeist] [Big One] keypad at D9 (0xE40F84F197C16C80): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] cards: X26 (0xAD5FF74D7CB3E37E) needs card1, locked: true
+[INFO] [ZED_BankHeist] [Big One] eyes: ALARM, gun, noticed by Customer 2, alarm cut: false, highest stars allowed: 6
+[INFO] [ZED_BankHeist] Alarm: Alarm: Someone saw your gun
+[INFO] [ZED_BankHeist] [Big One] Big One: the game's own bank alarm triggered, site 2175586847
+[INFO] [ZED_BankHeist] Big One dispatched through ZED red-zone lifecycle: id=99 centre=(-960.6, -1241.0) radius=45.0 lifetime=30.0
+[INFO] [ZED_BankHeist] [Big One] people: Guard 13 gets up from the chair (alarm)
+[WARN] perf hitch: severe 17496us top vise-luau 17237us, vise-compat-vicehook 191us, vise-menu 61us
+[INFO] [ZED_BankHeist] [Big One] doors: D5 id 0x5B4A4FB0F2B71D41 LOCKED | opens with: SEC CARD / SNAP / KICK | mark -976.65, -1242.48, -0.18 heading 5.93 | door -976.27, -1241.61, -0.02 | offset 0.37, 0.88, 0.15 | object 0xA33D245F64A18E91
+[INFO] [ZED_BankHeist] [Big One] doors: D10 id 0x0F8A961FBD25E117 LOCKED | opens with: SERVER CARD / SNAP | mark -974.13, -1252.38, -0.18 heading 1.34 | door -974.94, -1252.54, -0.02 | offset -0.80, -0.16, 0.15 | object 0xF364A8A2FFC31C95
+[INFO] [ZED_BankHeist] [Big One] doors: D9 id 0xE40F84F197C16C80 LOCKED | opens with: SERVER CARD / SNAP | mark -973.69, -1251.89, -0.18 heading 1.22 | door -974.59, -1251.59, -0.02 | offset -0.90, 0.30, 0.15 | object 0xC5A84FD817039CE9
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 5 sees her at 5 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 1 sees her at 15 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 2 sees her at 18 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] VISE tracked cruiser request bank=99 id=1 model=0x4A107770FE63D53A spawn=(-1006.0,-1163.3,-0.2) target=(-960.6,-1241.0,-0.2)
+[INFO] [ZED_BankHeist] Buzzard async vehicle spawn requested for bank 99 at (-931.0, -1109.3, 29.8)
+[INFO] [ZED_BankHeist] red-zone arrival blink: bank=99 hidden cadence=0.20s (same blip)
+[INFO] [ZED_BankHeist] red-zone arrival blink: bank=99 visible cycle=1/2 cadence=0.20s (same blip)
+[INFO] [ZED_BankHeist] GTA VI native helicopter blip created and entity-attached; bank=99
+[INFO] [ZED_BankHeist] Buzzard flight mode=orbit bank=99
+[INFO] [ZED_BankHeist] native Buzzard airborne police patrol started; pilot=s_m_x_vd_policehelicopter_00 bank=99
+[INFO] [ZED_BankHeist] Buffalo model spawned; VISE preset 0x1FD2CC6C applied
+[INFO] [ZED_BankHeist] [ZED_BankHeist] pursuit cruiser upgraded: 14/14 native tuning calls accepted; armour parts queued for check
+[INFO] [ZED_BankHeist] helicopter HUD cue LOS raw=false stable=false distance=134.6m
+[INFO] [ZED_BankHeist] red-zone arrival blink: bank=99 hidden cadence=0.20s (same blip)
+[INFO] [ZED_BankHeist] unique parking node selected bank=99 slot=1 radius=51.2m nearest_unit=infm
+[INFO] [ZED_BankHeist] dispatch road node bank=99 slot=1 style=786740 node=(-912.6,-1258.6,2.4) bank_dist=51.2m parking_radius=7.0m separation=15.0m heading=2.8
+[INFO] [ZED_BankHeist] VISE tracked cruiser + officer spawned for bank 99; road route started
+[INFO] [ZED_BankHeist] red-zone arrival blink: bank=99 visible cycle=2/2 cadence=0.20s (same blip)
+[INFO] [ZED_BankHeist] red-zone arrival blink complete: bank=99 cycles=2; blip handle retained
+[INFO] [ZED_BankHeist] helicopter black paint item fitted: item=0x7D8D706C rgb=(38,38,38); bank=99 (native accepted; visual read-back unavailable)
+[INFO] [ZED_BankHeist] cruiser partner officer seated (backup); bank=99
+[INFO] [ZED_BankHeist] [Big One] people: Guard 12 (s_f_x_aa_securityguardbank_00) at -968.32, -1247.96, 48.72: there
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#1 phase=driving: FULL loadout strip pass 1 (13 native removals accepted, spread over frames); held before strip: 0x9FCAD864 (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#2 phase=riding: FULL loadout strip pass 1 (13 native removals accepted, spread over frames); held before strip: 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [Big One] keypad at D22 (0xEC5AB3AA45A75C61): our reader is there
+[INFO] [ZED_BankHeist] [Big One] keypad at D11 (0x48A9767753BFA9F2): our reader is there
+[INFO] [ZED_BankHeist] [Big One] keypad at D5 (0x5B4A4FB0F2B71D41): our reader is there
+[INFO] [ZED_BankHeist] [Big One] keypad at D4 (0x67EF44D47631B019): our reader is there
+[INFO] [ZED_BankHeist] [Big One] keypad at D7 (0x1834F2DFE7389791): our reader is there
+[INFO] [ZED_BankHeist] [Big One] keypad at D7#2 (0x1834F2DFE7389791): our reader is there
+[INFO] [ZED_BankHeist] [Big One] keypad at D3 (0xD642DE00A0013BD6): our reader is there
+[INFO] [ZED_BankHeist] [Big One] keypad at D9 (0xE40F84F197C16C80): our reader is there
+[INFO] [ZED_BankHeist] [Big One] vault money: piece size 0.073 x 0.154 x 0.045, lowest -0.021
+[INFO] [ZED_BankHeist] [Big One] vault money: table 7: 50 of 50 pieces ($200000), 10 rounds, 0 old and 0 late pieces removed
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#1 phase=driving: weapon transition: (first read) -> 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#1 phase=driving: FULL loadout strip pass 2 (13 native removals accepted); held now: 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#1 phase=driving: give 0x29EB8AE0 Kalinga .50 requested (attempt 1, call ok=true, game accepted=1)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#2 phase=riding: weapon transition: (first read) -> 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#2 phase=riding: FULL loadout strip pass 2 (13 native removals accepted); held now: 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#2 phase=riding: give 0x29EB8AE0 Kalinga .50 requested (attempt 1, call ok=true, game accepted=1)
+[INFO] [ZED_BankHeist] [ZED_BankHeist] cruiser armour check: bulletproof glass=refused, tyre armour=refused, body armour=refused
+[INFO] [ZED_BankHeist] [Big One] eyes: she shoots, weapon 0x362C337E, silenced: true, counts as quiet
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 5 is dead
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#1 phase=driving: acquisition check: HAS_PED_GOT_WEAPON(0x29EB8AE0 Kalinga .50)=true
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#1 phase=driving: armed: 0x29EB8AE0 Kalinga .50 acquired, equip requested (accepted=true)
+[INFO] [ZED_BankHeist] [Big One] vault money: check table 7: 50 pieces, 0 gone, 0 loose, 0 out of place, holder ok
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#2 phase=riding: acquisition check: HAS_PED_GOT_WEAPON(0x29EB8AE0 Kalinga .50)=true
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#2 phase=riding: armed: 0x29EB8AE0 Kalinga .50 acquired, equip requested (accepted=true)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#1 phase=driving: weapon transition: 0x5595784F (stock/unknown) -> 0x29EB8AE0 Kalinga .50
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#2 phase=riding: weapon transition: 0x5595784F (stock/unknown) -> 0x29EB8AE0 Kalinga .50
+[INFO] [ZED_BankHeist] VISE tracked cruiser request bank=99 id=6 model=0x4A107770FE63D53A spawn=(-1004.7,-1319.4,-0.2) target=(-960.6,-1241.0,-0.2)
+[INFO] [ZED_BankHeist] Buffalo model spawned; VISE preset 0x1FD2CC6C applied
+[INFO] [ZED_BankHeist] [ZED_BankHeist] pursuit cruiser upgraded: 14/14 native tuning calls accepted; armour parts queued for check
+[INFO] [ZED_BankHeist] [ZED_BankHeist] unit ESP active: 1 labels on screen
+[INFO] [ZED_BankHeist] unique parking node selected bank=99 slot=2 radius=69.0m nearest_unit=44.2m
+[INFO] [ZED_BankHeist] dispatch road node bank=99 slot=2 style=786740 node=(-895.6,-1217.8,2.2) bank_dist=69.0m parking_radius=7.0m separation=15.0m heading=-3.1
+[INFO] [ZED_BankHeist] VISE tracked cruiser + officer spawned for bank 99; road route started
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#3 phase=driving: FULL loadout strip pass 1 (13 native removals accepted, spread over frames); held before strip: 0x9FCAD864 (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#3 phase=driving: weapon transition: (first read) -> 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#3 phase=driving: FULL loadout strip pass 2 (13 native removals accepted); held now: 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#3 phase=driving: give 0x29EB8AE0 Kalinga .50 requested (attempt 1, call ok=true, game accepted=1)
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 3 sees her at 17 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 4 sees her at 18 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [ZED_BankHeist] cruiser armour check: bulletproof glass=refused, tyre armour=refused, body armour=refused
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 327, dropped at most 0
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#3 phase=driving: acquisition check: HAS_PED_GOT_WEAPON(0x29EB8AE0 Kalinga .50)=true
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#3 phase=driving: armed: 0x29EB8AE0 Kalinga .50 acquired, equip requested (accepted=true)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#3 phase=driving: weapon transition: 0x5595784F (stock/unknown) -> 0x29EB8AE0 Kalinga .50
+[INFO] [ZED_BankHeist] VISE tracked cruiser request bank=99 id=8 model=0x4A107770FE63D53A spawn=(-870.6,-1239.5,-0.2) target=(-960.6,-1241.0,-0.2)
+[INFO] [ZED_BankHeist] Buffalo model spawned; VISE preset 0x1FD2CC6C applied
+[INFO] [ZED_BankHeist] [ZED_BankHeist] pursuit cruiser upgraded: 14/14 native tuning calls accepted; armour parts queued for check
+[INFO] [ZED_BankHeist] unique parking node selected bank=99 slot=3 radius=63.6m nearest_unit=34.9m
+[INFO] [ZED_BankHeist] dispatch road node bank=99 slot=3 style=786740 node=(-922.7,-1292.0,2.4) bank_dist=63.6m parking_radius=7.0m separation=15.0m heading=2.8
+[INFO] [ZED_BankHeist] VISE tracked cruiser + officer spawned for bank 99; road route started
+[INFO] [ZED_BankHeist] cruiser partner officer seated (backup); bank=99
+[WARN] perf hitch: severe 95417us top vise-luau 94689us, vise-compat-vicehook 642us, vise-menu 77us
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#4 phase=driving: FULL loadout strip pass 1 (13 native removals accepted, spread over frames); held before strip: 0x9FCAD864 (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#5 phase=riding: FULL loadout strip pass 1 (13 native removals accepted, spread over frames); held before strip: 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#4 phase=driving: weapon transition: (first read) -> 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#4 phase=driving: FULL loadout strip pass 2 (13 native removals accepted); held now: 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#4 phase=driving: give 0x29EB8AE0 Kalinga .50 requested (attempt 1, call ok=true, game accepted=1)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#5 phase=riding: weapon transition: (first read) -> 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [ZED_BankHeist] cruiser armour check: bulletproof glass=refused, tyre armour=refused, body armour=refused
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#5 phase=riding: FULL loadout strip pass 2 (13 native removals accepted); held now: 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#5 phase=riding: give 0x29EB8AE0 Kalinga .50 requested (attempt 1, call ok=true, game accepted=1)
+[INFO] [ZED_BankHeist] [Big One] eyes: Walking guard 2 sees her at 10 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#4 phase=driving: acquisition check: HAS_PED_GOT_WEAPON(0x29EB8AE0 Kalinga .50)=true
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#4 phase=driving: armed: 0x29EB8AE0 Kalinga .50 acquired, equip requested (accepted=true)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#5 phase=riding: acquisition check: HAS_PED_GOT_WEAPON(0x29EB8AE0 Kalinga .50)=true
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#5 phase=riding: armed: 0x29EB8AE0 Kalinga .50 acquired, equip requested (accepted=true)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#4 phase=driving: weapon transition: 0x5595784F (stock/unknown) -> 0x29EB8AE0 Kalinga .50
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 8 sees her at 9 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 backup#5 phase=riding: weapon transition: 0x5595784F (stock/unknown) -> 0x29EB8AE0 Kalinga .50
+[INFO] [ZED_BankHeist] [Big One] keypad at D21 (0x3795C6E77E92B97F): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] reader: 1 old one(s) removed: 0xEDE64EC706BAE140 0.06 m
+[INFO] [ZED_BankHeist] [Big One] keypad at D21#2 (0x3795C6E77E92B97F): the game's reader placed (locked), keypad depth 0.000, reader 0.08 x 0.02 x 0.12
+[INFO] [ZED_BankHeist] [Big One] doors: handle of D18: the door model puts it at { -946.07, -1252.21, 5.34 }
+[INFO] [ZED_BankHeist] VISE tracked cruiser request bank=99 id=11 model=0x4A107770FE63D53A spawn=(-1007.3,-1164.1,-0.2) target=(-960.6,-1241.0,-0.2)
+[INFO] [ZED_BankHeist] unique parking node selected bank=99 slot=4 radius=74.1m nearest_unit=16.8m
+[INFO] [ZED_BankHeist] dispatch road node bank=99 slot=4 style=786740 node=(-928.5,-1307.8,2.1) bank_dist=74.1m parking_radius=7.0m separation=15.0m heading=2.8
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#6 phase=driving: FULL loadout strip pass 1 (13 native removals accepted, spread over frames); held before strip: 0x5875B5DC Klose K17
+[INFO] [ZED_BankHeist] [Big One] doors: D18 id 0xF3F618B969EFC704 UNLOCKED | opens with: FREE | mark -943.05, -1252.18, 4.92 heading 1.53 | door -947.50, -1251.36, 5.56 | offset -4.45, 0.82, 0.65 | object 0x787C8E79D295C844
+[INFO] [ZED_BankHeist] [Big One] keypad at D21 (0x3795C6E77E92B97F): our reader is there
+[INFO] [ZED_BankHeist] [Big One] keypad at D21#2 (0x3795C6E77E92B97F): our reader is there
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#6 phase=driving: weapon transition: (first read) -> 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#6 phase=driving: FULL loadout strip pass 2 (13 native removals accepted); held now: 0x5595784F (stock/unknown)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#6 phase=driving: give 0x29EB8AE0 Kalinga .50 requested (attempt 1, call ok=true, game accepted=1)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#6 phase=driving: acquisition check: HAS_PED_GOT_WEAPON(0x29EB8AE0 Kalinga .50)=true
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#6 phase=driving: armed: 0x29EB8AE0 Kalinga .50 acquired, equip requested (accepted=true)
+[INFO] [ZED_BankHeist] [WEAPON] bank=99 lead#6 phase=driving: weapon transition: 0x5595784F (stock/unknown) -> 0x29EB8AE0 Kalinga .50
+[INFO] [ZED_BankHeist] [Big One] eyes: Walking guard 2 is dead
+[INFO] [ZED_BankHeist] red-zone blink started: bank=99 remaining=3.97s
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 3 (-941.8, -1248.1): not found by mission door ray or by model yet (still streaming, retrying)
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 9 (-956.9, -1217.2): not found by mission door ray or by model yet (still streaming, retrying)
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 10 (-956.5, -1217.9): not found by mission door ray or by model yet (still streaming, retrying)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=3.66s cadence=0.35s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=3.28s cadence=0.35s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=2.84s cadence=0.35s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=2.59s cadence=0.35s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=2.21s cadence=0.35s (same blip)
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 4: pursuit over, sight lost, he checks where she was last seen
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=1.80s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=1.74s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=1.69s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 3 (-941.8, -1248.1): id 0xE51D3E2AC63E1A06, was locked: false
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=1.64s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=1.59s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=1.54s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=1.42s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=1.27s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=1.17s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=1.07s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=0.91s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=0.82s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=0.65s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=0.56s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=0.45s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=0.31s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=0.21s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 hidden remaining=0.06s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red-zone blink: bank=99 visible remaining=-0.04s cadence=0.12s (same blip)
+[INFO] [ZED_BankHeist] red zone expired: bank=99; scene closed, cruisers/drivers withdrawing (despawn 175m), helicopter (despawn 450m)
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=7.09m/s stationary=false stuck=false engine=true target=571.7m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=6.69m/s stationary=false stuck=false engine=true target=194.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=9.44m/s stationary=false stuck=false engine=true target=384.5m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=16.15m/s stationary=false stuck=false engine=true target=585.8m
+[INFO] [ZED_BankHeist] police helicopter withdrawing from expired red-zone scene; bank=99
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 9 (-956.9, -1217.2): id 0xFF6A138D1BA5A908, was locked: false
+[INFO] [ZED_BankHeist] [Big One] people: Guard 11 (s_m_x_aa_securityguardbank_00) at -960.00, -1250.01, 48.69: there
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 4 sees her at 10 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [Big One] mission doors: mark 10 (-956.5, -1217.9): id 0x97D4948F31F54438, was locked: false
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=10.24m/s player_distance=170.4m target_distance=537.6m
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=0.00m/s player_distance=63.2m target_distance=198.6m
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=11.00m/s player_distance=64.6m target_distance=435.2m
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=10.15m/s player_distance=144.3m target_distance=575.0m
+[INFO] [ZED_BankHeist] pursuit: officer has line of sight to wanted player; withdrawal suspended, native police AI engaged (accepted=true); bank=99
+[INFO] [ZED_BankHeist] withdrawing cruiser driver despawned beyond 175m from player; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=198.6m
+[INFO] [ZED_BankHeist] withdrawing cruiser despawned beyond 175m from player; bank=99
+[INFO] [ZED_BankHeist] withdrawing cruiser despawned beyond 175m from player; bank=99
+[INFO] [ZED_BankHeist] withdrawing cruiser driver despawned beyond 175m from player; bank=99
+[INFO] [ZED_BankHeist] withdrawing cruiser driver despawned beyond 175m from player; bank=99
+[INFO] [ZED_BankHeist] withdrawing cruiser despawned beyond 175m from player; bank=99
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 287, dropped at most 0
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=9.12m/s player_distance=54.1m target_distance=211.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=11.58m/s stationary=false stuck=true engine=true target=228.6m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 9 sees her at 6 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 4 is dead
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=235.3m
+[INFO] [ZED_BankHeist] cruiser withdrawal: officer is not inside the tracked cruiser; boarding task required; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=1
+[INFO] [ZED_BankHeist] pursuit ended; officer resumes withdrawal; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal: officer is not inside the tracked cruiser; boarding task required; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=1
+[INFO] [ZED_BankHeist] backup officer withdrawal on foot; bank=99
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 9 is dead
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 3: pursuit over, sight lost, he checks where she was last seen
+[INFO] [ZED_BankHeist] officer withdrawal on-foot task issued after inactive boarding task; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=2
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 10 sees her at 10 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=2
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=237.4m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.03m/s stationary=false stuck=false engine=true target=235.3m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 3 is dead
+[INFO] [ZED_BankHeist] withdrawing helicopter despawned beyond 450m from player; bank=99
+[INFO] [ZED_BankHeist] officer withdrawal on-foot task issued after inactive boarding task; bank=99
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 6 is dead
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=3
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=3
+[INFO] [ZED_BankHeist] cruiser withdrawal: boarding stalled; vehicle_ok=true same_vehicle=false driver_ok=true task160=true bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal: boarding stalled; vehicle_ok=true same_vehicle=false driver_ok=true task160=true bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.18m/s stationary=false stuck=false engine=true target=238.4m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=4
+[INFO] [ZED_BankHeist] pursuit: officer has line of sight to wanted player; withdrawal suspended, native police AI engaged (accepted=true); bank=99
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 259, dropped at most 0
+[INFO] [ZED_BankHeist] officer withdrawal on-foot task issued after inactive boarding task; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=4
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.20m/s stationary=false stuck=false engine=true target=238.6m
+[INFO] [ZED_BankHeist] [Big One] elevator: 0x25F03A4C, got in at -977.13, -1238.47, 5.62 on floor 1, vault is floor 0, roof is floor 6, car at -976.46, -1238.35, 4.68
+[INFO] [ZED_BankHeist] Security card needed: Roof and vault need the security card.
+[INFO] ui_kit: script sprites 360/400 (warn 360)
+[WARN] game ui: script sprites 360/400 (warn 360)
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 8 is dead
+[WARN] game ui: script sprites 360/400 (warn 360)
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=5
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=6
+[INFO] [ZED_BankHeist] pursuit ended; officer resumes withdrawal; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=1
+[INFO] [ZED_BankHeist] [Big One] vault money: table 7 put away (other floor), $200000 left on it
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=7
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=2
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 2: pursuit over, sight lost, he checks where she was last seen
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 1: pursuit over, sight lost, he checks where she was last seen
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 10: pursuit over, sight lost, he checks where she was last seen
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=8
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=3
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 363, dropped at most 3
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=9
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=4
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 10 sees her at 23 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=700.0m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=239.2m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.01m/s stationary=true stuck=false engine=true target=239.2m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=900.0m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=231.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=900.0m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 7 sees her at 23 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.07m/s stationary=true stuck=false engine=true target=231.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=900.0m
+[INFO] [ZED_BankHeist] cruiser withdrawal: wedged; reversing out (try 1, accepted=true); bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=231.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal: wedged; reversing out (try 1, accepted=true); bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal: officer is in the tracked cruiser but not the driver seat; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=231.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=5
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=10
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 266, dropped at most 0
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.12m/s stationary=false stuck=false engine=true target=231.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=845.4m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=419.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.05m/s stationary=true stuck=false engine=true target=419.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=0.00m/s player_distance=47.6m target_distance=847.4m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=847.4m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=419.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal: wedged; reversing out (try 2, accepted=true); bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=847.4m
+[INFO] [ZED_BankHeist] cruiser withdrawal: wedged; reversing out (try 2, accepted=true); bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=419.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.06m/s stationary=false stuck=false engine=true target=846.2m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=416.6m
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=2.43m/s player_distance=44.0m target_distance=849.3m
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=0.24m/s player_distance=52.7m target_distance=413.2m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.02m/s stationary=false stuck=true engine=true target=426.8m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 7: pursuit over, sight lost, he checks where she was last seen
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 291, dropped at most 0
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=true engine=true target=425.5m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 7 sees her at 22 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=426.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=425.5m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=6
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=426.8m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 1 sees her at 14 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=247.0m
+[INFO] [ZED_BankHeist] cruiser withdrawal: wedged; reversing out (try 3, accepted=true); bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=7
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=900.0m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=228.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=228.8m
+[INFO] [ZED_BankHeist] pursuit: officer has line of sight to wanted player; withdrawal suspended, native police AI engaged (accepted=true); bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=228.8m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 1: pursuit over, sight lost, he checks where she was last seen
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 266, dropped at most 0
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=8
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.02m/s stationary=true stuck=false engine=true target=228.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=9
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=0.00m/s player_distance=35.7m target_distance=228.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=10
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=267.5m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=267.5m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=11
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=0.01m/s player_distance=34.8m target_distance=271.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=11
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 251, dropped at most 0
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=271.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=0.01m/s player_distance=40.5m target_distance=275.6m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=12
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=275.6m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 2 sees her at 19 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=true engine=true target=878.5m
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=9.49m/s player_distance=73.6m target_distance=298.0m
+[INFO] [ZED_BankHeist] door ESP hud: frame 6000, 103 door(s) in range, 20 on screen
+[INFO] [ZED_BankHeist] [Big One] vault money: table 7: 50 of 50 pieces ($200000), 10 rounds, 0 old and 0 late pieces removed
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.01m/s stationary=false stuck=true engine=true target=404.1m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=13
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=9.44m/s player_distance=117.7m target_distance=375.1m
+[INFO] [ZED_BankHeist] pursuit ended; officer resumes withdrawal; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=878.5m
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=true stuck=false engine=true target=878.5m
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 291, dropped at most 0
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 7: pursuit over, sight lost, he checks where she was last seen
+[INFO] [ZED_BankHeist] cruiser withdrawal movement bank=99 speed=12.27m/s player_distance=136.3m target_distance=357.8m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=14
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 2: pursuit over, sight lost, he checks where she was last seen
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 10: pursuit over, sight lost, he checks where she was last seen
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=878.5m
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 2 sees her at 24 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=15
+[INFO] [ZED_BankHeist] [Big One] vault money: check table 7: 50 pieces, 0 gone, 0 loose, 0 out of place, holder ok
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 1 sees her at 8 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] [Big One] eyes: Guard 10 sees her at 20 m, the game's police AI takes over
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.00m/s stationary=false stuck=false engine=true target=857.4m
+[INFO] [ZED_BankHeist] backup officer withdrawal on foot; bank=99
+[INFO] [ZED_BankHeist] cruiser withdrawal route issued; bank=99 speed=0.02m/s stationary=true stuck=false engine=true target=857.4m
+[INFO] [ZED_BankHeist] cruiser withdrawal boarding task issued; bank=99 attempt=16
