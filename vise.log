@@ -13,7 +13,7 @@
 [INFO] VISE::_SET_UPDATE_REMINDER ready
 [INFO] phone comms: notifications, sms, and calls registered
 [INFO] live native handler verification: verified=6829, skipped=0
-[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 1018 ms
+[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 966 ms
 [INFO] save blob: waiting for the runner's own save functions
 [INFO] vehicle search guard installed (a vehicle without all its parts counts as one that does not fit)
 [INFO] IS_PED_ON_FOOT component guard installed
@@ -125,7 +125,7 @@
 [INFO] [vise-vfs] initial scan: 3512 loose override(s) across 2 mount(s) [audio:/, homestead:/] (75886 KB)
 [INFO] [vise-vfs] patch scan: 0 file(s), 0 target(s), 0 conflict(s), 0 binary-skip(s)
 [INFO] [vise-vfs] initial stream scan: 0 stream asset(s) (0 KB, ignored=0)
-[INFO] [vise-vfs] startup_ms=1209 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
+[INFO] [vise-vfs] startup_ms=1578 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
 [INFO] [vise-vfs] deferring fiDevice hook (local_device_not_ready); waiting for fiDeviceLocal
 [INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
 [INFO] [vise-vfs] registered submenu inside vise-menu Extensions
@@ -149,9 +149,9 @@
 [INFO] game backdrop: data/ttdb/ui/ttdb_ui.ttpf not located; using gradient fallback
 [INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
 [INFO] DX12 overlay probe deferred until the first script tick plus 2000 ms (avoids the NVIDIA boot shader-compile deadlock)
-[INFO] [vise-vfs] startup_ms=8358 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
+[INFO] [vise-vfs] startup_ms=7985 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
 [INFO] [vise-vfs] hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
-[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 7144 ms after plugin load
+[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 6399 ms after plugin load
 [INFO] save blob: installed over the runner's save functions
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions.legacy.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions.legacy.awc
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions_booms.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions_booms.awc
@@ -168,17 +168,38 @@
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/gun_shot_smg_compact_nonfocus.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\gun_shot_smg_compact_nonfocus.awc
 [WARN] game ui atlas: read gfxfontlib_efigs.gfx by its place in scaleform_fontlib.rpf (0: 5377451 GFX, 1: 5376191 GFX, 2: 926563 GFX, 3: 5391677 GFX, 4: 6605786 GFX, 5: 1867821 GFX)
 [WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
-[INFO] save blob: SARC0015 read by the title (read_async, caller +0x83235A7EE): 0 of ours, new generation
-[INFO] save blob: SARC0015 read by the title (read_async, caller +0x83235A7EE): 0 of ours, same load
-[INFO] [vise-menu] live tick active: ped=(0xEA94CB5B8059A97B,0x200016B341300) pos=(-1161.1,173.7,1.2) clock=10:49 base=0x7FF6E8E20000 weathers=168
+[INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, new generation
+[INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, same load
+[INFO] [vise-menu] live tick active: ped=(0xA805374DAFBFE729,0x200016B341472) pos=(-1161.1,173.7,1.2) clock=10:49 base=0x7FF6E8E20000 weathers=168
 [INFO] [vise-textures] vise-textures 0.1.0 loaded (GTA VI 1.0.2.1 / VISE)
 [INFO] [vise-textures] textures folder: C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\textures (0 .dgtex file(s))
 [INFO] [vise-textures] standby: no .dgtex texture files in mods/textures or packages (nothing hooked)
-[WARN] perf hitch: severe 37980us top vise-menu 22944us, vise-compat-vicehook 6917us, vise-luau 5426us
-[INFO] [Real Guns] loaded: 54 guns on the list
-[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B11000000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
+[WARN] perf hitch: severe 45615us top vise-menu 25860us, vise-luau 10117us, vise-compat-vicehook 6856us
 [INFO] Frame generation safe mode: VISE did not patch IDXGISwapChain::Present/Present1 or ID3D12CommandQueue::ExecuteCommandLists on the shared dxgi.dll/d3d12.dll vtables (VODKA Page Up upscaler, sl.interposer.dll, DLSS-G, FSR3 frame generation, or XeSS-FG). VISE Menu keeps drawing on the external D3D11 overlay. Set frame_gen_compat = off in vise.ini to force the in-process DX12 hook (that turns frame generation off).
 [INFO] External HUD fallback active: vise.ui and native HUD callbacks will render through VISE Menu's external D3D11 overlay
+[INFO] [ZED_BankHeist] settings file ZED_Bank_settings.luau loaded
+[INFO] [ZED_BankHeist] BUILD 2026-12-30.5: people in the Big One answer when greeted or provoked
+[INFO] [ZED_BankHeist] police deployment exports ready: cruiser + helicopter
+[INFO] [ZED_BankHeist] controller: connected=false backend=none type=none name=nil
+[INFO] [ZED_BankHeist] [Big One] Sinfrontera mission module initialized in isolated state
+[INFO] [ZED_BankHeist] ZED_BankHeist v1.0.26 loaded (public build). 8 vault(s).
+[INFO] [Real Guns] loaded: 54 guns on the list
+[WARN] game ui atlas: the font file was read when the game opened its archive at start-up
+[WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\lib\ui_kit_atlas.png' as 'vise_ui_kit_atlas' 2048x1024 key=0xBBA10EB7CA441936
+[WARN] game ui picture: decoded first=#FFFFFFFF checksum=0xA076A642 (8388608 bytes)
+[INFO] ui_kit: sprite native by name: 0x9F47B86CD5A28148; calling it by hash 0x9F47B86CD5A28148
+[INFO] ui_kit: atlas lib/ui_kit_atlas.png loaded as 0xBBA10EB7CA441936, in its dictionary: true
+[INFO] ui_kit: drawing with game (game sprites)
+[WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\heli_spin.png' as 'ui_kit_ZED_Bank_images_heli_spin_png' 1024x1024 key=0xB80C93A34FB0225C
+[WARN] game ui picture: decoded first=#00000000 checksum=0x1674FCA1 (4194304 bytes)
+[INFO] [ZED_BankHeist] [Big One] map: the big bank is marked, look high, number 140033, box 3
+[INFO] [ZED_BankHeist] save-load fix: kit set to 0 charges
+[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B0F800000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
+[WARN] game ui picture: loaded 'C:\Users\<user>\Documents\vodka-continued-win64 (1)\scripts\ZED_Bank_images\arrow_spin.png' as 'ui_kit_ZED_Bank_images_arrow_spin_png' 1024x1024 key=0xBB60BCFCBAF6E920
+[WARN] game ui picture: decoded first=#00000000 checksum=0x55A6BE19 (4194304 bytes)
+[INFO] [ZED_BankHeist] controller: connected=true backend=hid type=dualshock name=DualShock Controller
+[WARN] game ui atlas: built 2048x1024 from the game's files: 8 fonts, 976 glyphs, 39 icons, 15 shapes in 2018 ms
+[INFO] ui_kit: text and buttons now in the game's own font and icons (0x600655CEC00C9C6C)
 [INFO] [Real Guns] Duke 1922 -> Colt M1911
 [INFO] [Real Guns] long name: Duke 1922 Pistol -> Colt M1911 Pistol
 [INFO] [Real Guns] Fairview Kalinga .50 -> Desert Eagle .50
@@ -288,9 +309,12 @@
 [INFO] [Real Guns] Coil Shocker -> Taser X26
 [INFO] [Real Guns] long name: Shocker Stun Gun -> Taser X26 Stun Gun
 [INFO] [Real Guns] round 1: 54 of 54 guns have their real name, 21 of 21 brands, 54 long names
-[INFO] script ticks: 322 in the last 10 s (32.2 Hz, every game frame); 989 game script contexts passed over (no resource container)
-[INFO] script ticks: 196 in the last 10 s (19.6 Hz, every game frame); 3700 game script contexts passed over (no resource container)
-[INFO] script ticks: 224 in the last 10 s (22.4 Hz, every game frame); 3718 game script contexts passed over (no resource container)
-[INFO] script ticks: 250 in the last 10 s (25.0 Hz, every game frame); 353 game script contexts passed over (no resource container)
-[INFO] script ticks: 264 in the last 10 s (26.4 Hz, every game frame); 476 game script contexts passed over (no resource container)
-[INFO] script ticks: 226 in the last 10 s (22.6 Hz, every game frame); 922 game script contexts passed over (no resource container)
+[INFO] script ticks: 291 in the last 10 s (29.1 Hz, every game frame); 1720 game script contexts passed over (no resource container)
+[INFO] script ticks: 198 in the last 10 s (19.8 Hz, every game frame); 2235 game script contexts passed over (no resource container)
+[INFO] [ZED_BankHeist] pickup: the drill is on Yasmani's counter
+[INFO] ui_kit: last 600 ticks: 51 game frames without a tick, most pieces in a frame 0, dropped at most 0
+[INFO] script ticks: 227 in the last 10 s (22.7 Hz, every game frame); 4150 game script contexts passed over (no resource container)
+[INFO] script ticks: 125 in the last 10 s (12.5 Hz, every game frame); 1430 game script contexts passed over (no resource container)
+[INFO] script ticks: 149 in the last 10 s (14.9 Hz, every game frame); 3212 game script contexts passed over (no resource container)
+[INFO] ui_kit: last 600 ticks: 0 game frames without a tick, most pieces in a frame 0, dropped at most 0
+[INFO] script ticks: 283 in the last 10 s (28.3 Hz, every game frame); 455 game script contexts passed over (no resource container)
