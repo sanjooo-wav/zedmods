@@ -13,7 +13,7 @@
 [INFO] VISE::_SET_UPDATE_REMINDER ready
 [INFO] phone comms: notifications, sms, and calls registered
 [INFO] live native handler verification: verified=6829, skipped=0
-[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 1051 ms
+[INFO] profile code patterns searched 95 MiB of code (2 readable runs) in 870 ms
 [INFO] save blob: waiting for the runner's own save functions
 [INFO] vehicle search guard installed (a vehicle without all its parts counts as one that does not fit)
 [INFO] IS_PED_ON_FOOT component guard installed
@@ -125,7 +125,7 @@
 [INFO] [vise-vfs] initial scan: 3512 loose override(s) across 2 mount(s) [audio:/, homestead:/] (75886 KB)
 [INFO] [vise-vfs] patch scan: 0 file(s), 0 target(s), 0 conflict(s), 0 binary-skip(s)
 [INFO] [vise-vfs] initial stream scan: 0 stream asset(s) (0 KB, ignored=0)
-[INFO] [vise-vfs] startup_ms=1524 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
+[INFO] [vise-vfs] startup_ms=1599 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
 [INFO] [vise-vfs] deferring fiDevice hook (local_device_not_ready); waiting for fiDeviceLocal
 [INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
 [INFO] [vise-vfs] registered submenu inside vise-menu Extensions
@@ -149,9 +149,9 @@
 [INFO] game backdrop: data/ttdb/ui/ttdb_ui.ttpf not located; using gradient fallback
 [INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
 [INFO] DX12 overlay probe deferred until the first script tick plus 2000 ms (avoids the NVIDIA boot shader-compile deadlock)
-[INFO] [vise-vfs] startup_ms=8720 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
+[INFO] [vise-vfs] startup_ms=20472 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
 [INFO] [vise-vfs] hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
-[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 7190 ms after plugin load
+[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 18866 ms after plugin load
 [INFO] save blob: installed over the runner's save functions
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions.legacy.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions.legacy.awc
 [INFO] [vise-vfs] redirect audio:/sfx/core.resident/explosions_booms.awc -> C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\audio\sfx\core.resident\explosions_booms.awc
@@ -170,129 +170,20 @@
 [WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
 [INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, new generation
 [INFO] save blob: SARC0015 read by the title (read_async, caller +0x8327DA7EE): 0 of ours, same load
-[INFO] [vise-menu] live tick active: ped=(0xE85CF52FFA2DA0B0,0x200016B342E31) pos=(-1220.8,84.6,1.1) clock=11:15 base=0x7FF6E8E20000 weathers=168
+[INFO] [vise-menu] live tick active: ped=(0x5AF79ECC9537F44C,0x200016B342EF4) pos=(-1220.8,84.6,1.1) clock=11:15 base=0x7FF6E8E20000 weathers=168
 [INFO] [vise-textures] vise-textures 0.1.0 loaded (GTA VI 1.0.2.1 / VISE)
 [INFO] [vise-textures] textures folder: C:\Users\<user>\Documents\vodka-continued-win64 (1)\mods\textures (0 .dgtex file(s))
 [INFO] [vise-textures] standby: no .dgtex texture files in mods/textures or packages (nothing hooked)
-[WARN] perf hitch: severe 68272us top vise-luau 42292us, vise-menu 20473us, vise-compat-vicehook 4744us
+[WARN] perf hitch: severe 42777us top vise-menu 22949us, vise-luau 10087us, vise-compat-vicehook 6739us
 [INFO] Frame generation safe mode: VISE did not patch IDXGISwapChain::Present/Present1 or ID3D12CommandQueue::ExecuteCommandLists on the shared dxgi.dll/d3d12.dll vtables (VODKA Page Up upscaler, sl.interposer.dll, DLSS-G, FSR3 frame generation, or XeSS-FG). VISE Menu keeps drawing on the external D3D11 overlay. Set frame_gen_compat = off in vise.ini to force the in-process DX12 hook (that turns frame generation off).
 [INFO] External HUD fallback active: vise.ui and native HUD callbacks will render through VISE Menu's external D3D11 overlay
-[INFO] [Real Guns] loaded: 54 guns on the list
 [WARN] Luau script not loaded: ZED_Bank.luau is over the 262144-byte source limit (raise max_source_bytes in vise.ini or move code into require() modules)
-[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B12A00000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
-[INFO] [Real Guns] Duke 1922 -> Colt M1911
-[INFO] [Real Guns] long name: Duke 1922 Pistol -> Colt M1911 Pistol
-[INFO] [Real Guns] Fairview Kalinga .50 -> Desert Eagle .50
-[INFO] [Real Guns] long name: Kalinga .50 Pistol -> Desert Eagle .50 Pistol
-[INFO] [Real Guns] Girardi ES9 -> Beretta M9
-[INFO] [Real Guns] long name: Girardi ES9 Pistol -> Beretta M9 Pistol
-[INFO] [Real Guns] Girardi ES18 -> Beretta 93R
-[INFO] [Real Guns] long name: Girardi ES18 Pistol -> Beretta 93R Pistol
-[INFO] [Real Guns] Klose K17 -> Glock 17
-[INFO] [Real Guns] long name: Klose K17 Pistol -> Glock 17 Pistol
-[INFO] [Real Guns] Klose K17 MCD -> Glock 18
-[INFO] [Real Guns] long name: Klose K17 MCD Pistol -> Glock 18 Pistol
-[INFO] [Real Guns] Schlamm DRX -> SIG Sauer P320
-[INFO] [Real Guns] long name: Schlamm DRX Pistol -> SIG Sauer P320 Pistol
-[INFO] [Real Guns] Scorpio Nipper .38 -> Taurus TCP .380
-[INFO] [Real Guns] long name: Nipper .38 Pistol -> Taurus TCP .380 Pistol
-[INFO] [Real Guns] Duke Mustang .357 -> Colt Python .357
-[INFO] [Real Guns] long name: Duke Mustang .357 Revolver -> Colt Python .357 Revolver
-[INFO] [Real Guns] Hawk & Little .38 -> S&W Model 10 .38
-[INFO] [Real Guns] long name: H&L .38 Revolver -> S&W Model 10 .38 Revolver
-[INFO] [Real Guns] Hawk & Little Morgan -> S&W Model 29
-[INFO] [Real Guns] long name: H&L Morgan Revolver -> S&W Model 29 Revolver
-[INFO] [Real Guns] Scorpio Akulus -> Taurus Raging Bull
-[INFO] [Real Guns] long name: Scorpio Akulus Revolver -> Taurus Raging Bull Revolver
-[INFO] [Real Guns] Wortham WCR1 -> Ruger LCR
-[INFO] [Real Guns] long name: WCR1 Compact Revolver -> Ruger LCR Compact Revolver
-[INFO] [Real Guns] AdB PD-90 -> FN P90
-[INFO] [Real Guns] long name: PD-90 SMG -> FN P90 SMG
-[INFO] [Real Guns] BZI Vatra -> CZ Scorpion EVO 3
-[INFO] [Real Guns] long name: Vatra SMG -> CZ Scorpion EVO 3 SMG
-[INFO] [Real Guns] Deever Tech DSG -> KRISS Vector
-[INFO] [Real Guns] long name: Deever Tech DSG SMG -> KRISS Vector SMG
-[INFO] [Real Guns] Schlamm DW-9 -> SIG Sauer MPX
-[INFO] [Real Guns] long name: Schlamm DW-9 SMG -> SIG Sauer MPX SMG
-[INFO] [Real Guns] Vom Feuer VF5 -> H&K MP5
-[INFO] [Real Guns] long name: VF5 SMG -> H&K MP5 SMG
-[INFO] [Real Guns] Vom Feuer VF5C -> H&K MP5K
-[INFO] [Real Guns] long name: VF5C SMG -> H&K MP5K SMG
-[INFO] [Real Guns] Wortham W-10 -> Ruger MP9
-[INFO] [Real Guns] long name: W-10 SMG -> Ruger MP9 SMG
-[INFO] [Real Guns] Zhang Wu Type 9 -> TEC-9
-[INFO] [Real Guns] long name: Type 9 SMG -> TEC-9 SMG
-[INFO] [Real Guns] AdB FRA -> FN FAL
-[INFO] [Real Guns] long name: FRA Assault Rifle -> FN FAL Assault Rifle
-[INFO] [Real Guns] Duke 556 -> Colt M4A1
-[INFO] [Real Guns] long name: Duke 556 Assault Rifle -> Colt M4A1 Assault Rifle
-[INFO] [Real Guns] Hillinger Heathen -> Springfield Hellion
-[INFO] [Real Guns] long name: Heathen Assault Rifle -> Springfield Hellion Assault Rifle
-[INFO] [Real Guns] Kozlov Hind -> AK Draco
-[INFO] [Real Guns] long name: Kozlov Hind Assault Rifle -> AK Draco Assault Rifle
-[INFO] [Real Guns] Kozlov KZ-59 -> AK-47
-[INFO] [Real Guns] long name: KZ-59 Assault Rifle -> AK-47 Assault Rifle
-[INFO] [Real Guns] Vom Feuer VF-G1 -> H&K G36C
-[INFO] [Real Guns] long name: VF-G1 Assault Rifle -> H&K G36C Assault Rifle
-[INFO] [Real Guns] Hawk & Little Mediator -> S&W M&P FPC
-[INFO] [Real Guns] long name: H&L Mediator Rifle -> S&W M&P FPC Rifle
-[INFO] [Real Guns] Hillinger M306 -> Springfield M1A
-[INFO] [Real Guns] long name: M306 Rifle -> Springfield M1A Rifle
-[INFO] [Real Guns] Hillinger M306 TMR -> Springfield M21
-[INFO] [Real Guns] long name: M306 TMR Rifle -> Springfield M21 Rifle
-[INFO] [Real Guns] Wortham W-14 -> Ruger Mini-14
-[INFO] [Real Guns] long name: W-14 Rifle -> Ruger Mini-14 Rifle
-[INFO] [Real Guns] Wortham W-22 -> Ruger 10/22
-[INFO] [Real Guns] long name: W-22 Small Game Rifle -> Ruger 10/22 Small Game Rifle
-[INFO] [Real Guns] Fortune & Son Gorse 425 -> Remington TAC-14
-[INFO] [Real Guns] long name: Gorse 425 Shotgun -> Remington TAC-14 Shotgun
-[INFO] [Real Guns] Fortune & Son Moreland 850 -> Remington 870
-[INFO] [Real Guns] long name: Moreland 850 Shotgun -> Remington 870 Shotgun
-[INFO] [Real Guns] Girardi AZ1200 -> Beretta 1301
-[INFO] [Real Guns] long name: Girardi AZ1200 Shotgun -> Beretta 1301 Shotgun
-[INFO] [Real Guns] Girardi Super400 -> Beretta A400
-[INFO] [Real Guns] long name: Girardi Super400 Shotgun -> Beretta A400 Shotgun
-[INFO] [Real Guns] Girardi Verro -> Benelli M4 Short
-[INFO] [Real Guns] long name: Girardi Verro Shotgun -> Benelli M4 Short Shotgun
-[INFO] [Real Guns] Goodwin Comshot 12 -> SPAS-12
-[INFO] [Real Guns] long name: Comshot 12 Shotgun -> SPAS-12 Shotgun
-[INFO] [Real Guns] Kozlov KVGA-12 -> Saiga-12
-[INFO] [Real Guns] long name: KVGA-12 Shotgun -> Saiga-12 Shotgun
-[INFO] [Real Guns] Mason & Keen Longshot -> Browning Citori
-[INFO] [Real Guns] long name: MK Longshot Shotgun -> Browning Citori Shotgun
-[INFO] [Real Guns] Mason & Keen Shortstraw -> Browning Citori Sawed-Off
-[INFO] [Real Guns] long name: MK Shortstraw Shotgun -> Browning Citori Sawed-Off Shotgun
-[INFO] [Real Guns] Shrewsbury Drifter -> Winchester Model 21
-[INFO] [Real Guns] long name: Shrewsbury Drifter Shotgun -> Winchester Model 21 Shotgun
-[INFO] [Real Guns] Shrewsbury Hobo -> Winchester 21 Sawed-Off
-[INFO] [Real Guns] long name: Shrewsbury Hobo Shotgun -> Winchester 21 Sawed-Off Shotgun
-[INFO] [Real Guns] Fairview FF-50 -> Barrett M82
-[INFO] [Real Guns] long name: FF-50 Sniper -> Barrett M82 Sniper
-[INFO] [Real Guns] Fairview FF-SR -> Barrett MRAD
-[INFO] [Real Guns] long name: FF-SR Sniper -> Barrett MRAD Sniper
-[INFO] [Real Guns] Fortune & Son Laird 350 -> Remington 700
-[INFO] [Real Guns] long name: Laird 350 Sniper -> Remington 700 Sniper
-[INFO] [Real Guns] Shrewsbury SM-69 -> Winchester Model 70
-[INFO] [Real Guns] long name: SM-69 Sniper -> Winchester Model 70 Sniper
-[INFO] [Real Guns] Shrewsbury SMS-01 -> Winchester XPR
-[INFO] [Real Guns] long name: SMS-01 Sniper -> Winchester XPR Sniper
-[INFO] [Real Guns] AdB M350 -> FN M249
-[INFO] [Real Guns] long name: M350 LMG -> FN M249 LMG
-[INFO] [Real Guns] Goodwin LMG 6 -> M60E6
-[INFO] [Real Guns] long name: LMG 6 Machine Gun -> M60E6 Machine Gun
-[INFO] [Real Guns] Deever Tech GLR40 -> Milkor MGL
-[INFO] [Real Guns] long name: GLR40 Launcher -> Milkor MGL Launcher
-[INFO] [Real Guns] Hauners H-AT -> M72 LAW
-[INFO] [Real Guns] long name: H-AT Launcher -> M72 LAW Launcher
-[INFO] [Real Guns] Hillinger Boomer -> M79
-[INFO] [Real Guns] long name: Boomer Launcher -> M79 Launcher
-[INFO] [Real Guns] Coil Shocker -> Taser X26
-[INFO] [Real Guns] long name: Shocker Stun Gun -> Taser X26 Stun Gun
-[INFO] [Real Guns] round 1: 54 of 54 guns have their real name, 21 of 21 brands, 54 long names
-[INFO] script ticks: 303 in the last 10 s (30.3 Hz, every game frame); 1444 game script contexts passed over (no resource container)
-[INFO] script ticks: 266 in the last 10 s (26.6 Hz, every game frame); 1753 game script contexts passed over (no resource container)
-[INFO] script ticks: 200 in the last 10 s (20.0 Hz, every game frame); 7556 game script contexts passed over (no resource container)
-[INFO] script ticks: 224 in the last 10 s (22.4 Hz, every game frame); 1845 game script contexts passed over (no resource container)
+[INFO] script-thread bridge locked onto rich scrProgram=0x0000000B0F800000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
+[INFO] script ticks: 239 in the last 10 s (23.9 Hz, every game frame); 2873 game script contexts passed over (no resource container)
+[INFO] script ticks: 194 in the last 10 s (19.4 Hz, every game frame); 2898 game script contexts passed over (no resource container)
+[INFO] script ticks: 227 in the last 10 s (22.7 Hz, every game frame); 7073 game script contexts passed over (no resource container)
+[INFO] script ticks: 248 in the last 10 s (24.8 Hz, every game frame); 571 game script contexts passed over (no resource container)
+[INFO] script ticks: 135 in the last 10 s (13.5 Hz, every game frame); 2091 game script contexts passed over (no resource container)
+[INFO] script ticks: 188 in the last 10 s (18.8 Hz, every game frame); 2304 game script contexts passed over (no resource container)
+[WARN] perf hitch: severe 170273us top vise-menu 170058us, vise-compat-vicehook 191us, vise-luau 14us
 [INFO] vise-menu: using a native DirectComposition surface for the D3D11 overlay
-[INFO] script ticks: 297 in the last 10 s (29.7 Hz, every game frame); 261 game script contexts passed over (no resource container)
-[INFO] script ticks: 294 in the last 10 s (29.4 Hz, every game frame); 0 game script contexts passed over (no resource container)
